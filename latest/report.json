@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1795921408,
+  "analyzed_at": 1795921470,
   "analyzed_symbols": 21,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2741,37 +2741,49 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.084043,
+      "duration_s": 0.92898,
       "event": "end",
-      "finished_at_utc": "2026-11-29T03:03:14.546136+00:00",
+      "finished_at_utc": "2026-11-29T03:04:15.989475+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "46218571748",
-      "started_at_utc": "2026-11-29T03:03:13.462116+00:00",
+      "run_id": "46218651275",
+      "started_at_utc": "2026-11-29T03:04:15.060520+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 13.828803,
+      "duration_s": 13.804256,
       "event": "end",
-      "finished_at_utc": "2026-11-29T03:03:28.375700+00:00",
+      "finished_at_utc": "2026-11-29T03:04:29.794569+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "46218571748",
-      "started_at_utc": "2026-11-29T03:03:14.546926+00:00",
+      "run_id": "46218651275",
+      "started_at_utc": "2026-11-29T03:04:15.990343+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.38611,
+      "duration_s": 0.590578,
       "event": "end",
-      "finished_at_utc": "2026-11-29T03:03:28.761944+00:00",
+      "finished_at_utc": "2026-11-29T03:04:30.513460+00:00",
+      "phase": "financial_quotes_and_evaluation",
+      "run_attempt": "1",
+      "run_id": "46218651275",
+      "started_at_utc": "2026-11-29T03:04:29.922889+00:00",
+      "status": "OK",
+      "telemetry": "phase_v1"
+    },
+    {
+      "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
+      "duration_s": 0.980076,
+      "event": "end",
+      "finished_at_utc": "2026-11-29T03:04:30.774777+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "46218571748",
-      "started_at_utc": "2026-11-29T03:03:28.375845+00:00",
+      "run_id": "46218651275",
+      "started_at_utc": "2026-11-29T03:04:29.794722+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -6695,7 +6707,7 @@
       "family": "14cfbb9f4aedb2e313aa",
       "formed_at": 1795921200,
       "id": "14cfbb9f4aedb2e313aa",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "717.97",
       "lower": "717.97",
       "observations": [],
@@ -7398,7 +7410,7 @@
       "family": "192a3ada1b736ec36d1e",
       "formed_at": 1795920300,
       "id": "192a3ada1b736ec36d1e",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "62.258",
       "lower": "62.258",
       "observations": [],
@@ -11199,7 +11211,7 @@
       "family": "32e92b01db4cd32d9a09",
       "formed_at": 1795920300,
       "id": "32e92b01db4cd32d9a09",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "0.05164",
       "lower": "0.05164",
       "observations": [],
@@ -11448,21 +11460,23 @@
       "atr": "0.0001686444607512100830589764379",
       "detected_at": 1795921200,
       "entry_started_at": 1795921380,
-      "expires_at": 1795923180,
+      "expires_at": 1795921560,
       "family": "33d6b0b18db8153ce7b9",
       "formed_at": 1795921200,
       "id": "33d6b0b18db8153ce7b9",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "0.052",
       "lower": "0.05164",
-      "observations": [],
+      "observations": [
+        "VOLUME_M1_PERCENT=395.3107181154363329985872581"
+      ],
       "preparation_expires_at": 1795923000,
       "reaction_at": 1795921380,
       "reaction_extreme": null,
       "reason": "",
-      "revision": 0,
+      "revision": 1,
       "side": "LONG",
-      "status": "POSSIVEL",
+      "status": "ATIVO",
       "stop": "0.05191",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "HBAR_USDT",
@@ -11471,15 +11485,46 @@
         "ANTECIPADA": {
           "entry_high": "0.05212",
           "entry_low": "0.05204",
-          "financial": {},
+          "financial": {
+            "assumptions": [],
+            "mode": "paper",
+            "reasons": [
+              "PLANO_NAO_ATUAL"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.05208",
-          "status": "AGUARDANDO_CONFIRMACAO",
+          "status": "ENCERRADA",
           "stop": "0.05191",
           "target": "0.05210",
           "target_origin": "PIVO_CONHECIDO",
           "triggered_at": 1795921380
+        },
+        "CONFIRMADA": {
+          "entry_high": "0.05212",
+          "entry_low": "0.05204",
+          "financial": {
+            "assumptions": [
+              "FUNDING_FUTURO_MANTIDO_POR_6H",
+              "DESLIZAMENTO_ESTIMADO",
+              "TAXA_SIMULADA_NAO_PESSOAL"
+            ],
+            "mode": "paper",
+            "reasons": [
+              "RETORNO_RISCO_INSUFICIENTE"
+            ],
+            "status": "BLOQUEADA"
+          },
+          "kind": "CONFIRMADA",
+          "reason": "",
+          "reference": "0.05208",
+          "status": "VALIDA",
+          "stop": "0.05191",
+          "target": "0.05210",
+          "target_origin": "PIVO_CONHECIDO",
+          "triggered_at": 1795921440
         }
       }
     },
@@ -35020,7 +35065,7 @@
       "family": "c2be7e5a5aca558fc878",
       "formed_at": 1795921200,
       "id": "c2be7e5a5aca558fc878",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "0.2882",
       "lower": "0.2882",
       "observations": [],
@@ -39359,7 +39404,7 @@
       "family": "db35d4a7bc7aebbce224",
       "formed_at": 1795921200,
       "id": "db35d4a7bc7aebbce224",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "0.2948",
       "lower": "0.2882",
       "observations": [],
@@ -44270,7 +44315,7 @@
       "family": "fb7eb3ba7ba629bb0f82",
       "formed_at": 1795921200,
       "id": "fb7eb3ba7ba629bb0f82",
-      "last_bar": 1795921380,
+      "last_bar": 1795921440,
       "level": "0.05164",
       "lower": "0.05164",
       "observations": [],
@@ -45378,7 +45423,18 @@
   "selected_symbols": 21,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
-    "candidatos": [],
+    "candidatos": [
+      {
+        "confirmado_em": 1795921440,
+        "contrato": "HBAR_USDT",
+        "direcao": "LONG",
+        "motivos": [
+          "PLANO_FINANCEIRO_INDISPONIVEL"
+        ],
+        "plano": "33d6b0b18db8153ce7b9",
+        "status": "DESCARTADO"
+      }
+    ],
     "modo": "SIMULACAO"
   },
   "source_status": "OK"
