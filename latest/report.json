@@ -1,6 +1,6 @@
 {
-  "analyzed_at": 1795993710,
-  "analyzed_symbols": 24,
+  "analyzed_at": 1795993772,
+  "analyzed_symbols": 25,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
   "excluded": [
@@ -135,10 +135,6 @@
     {
       "reason": "CLASSIFICACAO_PENDENTE",
       "symbol": "TRUMPOFFICIAL_USDT"
-    },
-    {
-      "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
-      "symbol": "BCH_USDT"
     },
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -2725,37 +2721,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.479647,
+      "duration_s": 1.455808,
       "event": "end",
-      "finished_at_utc": "2026-11-29T23:08:15.172217+00:00",
+      "finished_at_utc": "2026-11-29T23:09:15.415364+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "46321620462",
-      "started_at_utc": "2026-11-29T23:08:13.692599+00:00",
+      "run_id": "46321709862",
+      "started_at_utc": "2026-11-29T23:09:13.959582+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 15.867349,
+      "duration_s": 16.700081,
       "event": "end",
-      "finished_at_utc": "2026-11-29T23:08:31.040241+00:00",
+      "finished_at_utc": "2026-11-29T23:09:32.116065+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "46321620462",
-      "started_at_utc": "2026-11-29T23:08:15.172923+00:00",
+      "run_id": "46321709862",
+      "started_at_utc": "2026-11-29T23:09:15.416014+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.257076,
+      "duration_s": 0.237404,
       "event": "end",
-      "finished_at_utc": "2026-11-29T23:08:31.297429+00:00",
+      "finished_at_utc": "2026-11-29T23:09:32.353557+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "46321620462",
-      "started_at_utc": "2026-11-29T23:08:31.040382+00:00",
+      "run_id": "46321709862",
+      "started_at_utc": "2026-11-29T23:09:32.116178+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -22394,7 +22390,7 @@
       "family": "c470256495039a42e605",
       "formed_at": 1795992300,
       "id": "c470256495039a42e605",
-      "last_bar": 1795993680,
+      "last_bar": 1795993740,
       "level": "186.25",
       "lower": "181.79",
       "observations": [],
@@ -28857,9 +28853,88 @@
           "triggered_at": 1795935720
         }
       }
+    },
+    {
+      "atr": "1.371233299537937050187481445",
+      "detected_at": 1795989600,
+      "entry_started_at": 0,
+      "expires_at": 1795991400,
+      "family": "b2f9651a813369eaeea8",
+      "formed_at": 1795989600,
+      "id": "b2f9651a813369eaeea8",
+      "last_bar": 1795991400,
+      "level": "216.1",
+      "lower": "211.27",
+      "observations": [],
+      "preparation_expires_at": 1795991400,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "PRAZO_ENCERRADO",
+      "revision": 0,
+      "side": "LONG",
+      "status": "EXPIRADO",
+      "stop": "215.41",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "BCH_USDT",
+      "upper": "216.1",
+      "variants": {}
+    },
+    {
+      "atr": "1.371233299537937050187481445",
+      "detected_at": 1795989600,
+      "entry_started_at": 1795989720,
+      "expires_at": 1795989900,
+      "family": "365097a5a5a8d2f6a4f0",
+      "formed_at": 1795989600,
+      "id": "365097a5a5a8d2f6a4f0",
+      "last_bar": 1795989780,
+      "level": "211.27",
+      "lower": "211.27",
+      "observations": [
+        "VOLUME_M1_PERCENT=5421.052631578947368421052632"
+      ],
+      "preparation_expires_at": 1795991400,
+      "reaction_at": 1795989720,
+      "reaction_extreme": null,
+      "reason": "GATILHO_M1_ATRASADO",
+      "revision": 1,
+      "side": "SHORT",
+      "status": "EVENTO_PASSADO",
+      "stop": "211.96",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "BCH_USDT",
+      "upper": "216.1",
+      "variants": {
+        "ANTECIPADA": {
+          "entry_high": "211.12",
+          "entry_low": "210.78",
+          "financial": {},
+          "kind": "ANTECIPADA",
+          "reason": "",
+          "reference": "211.12",
+          "status": "ENCERRADA",
+          "stop": "211.96",
+          "target": "209.23",
+          "target_origin": "PIVO_CONHECIDO",
+          "triggered_at": 1795989720
+        },
+        "CONFIRMADA": {
+          "entry_high": "211.12",
+          "entry_low": "210.78",
+          "financial": {},
+          "kind": "CONFIRMADA",
+          "reason": "",
+          "reference": "211.12",
+          "status": "ENCERRADA",
+          "stop": "211.96",
+          "target": "209.23",
+          "target_origin": "PIVO_CONHECIDO",
+          "triggered_at": 1795989780
+        }
+      }
     }
   ],
-  "selected_symbols": 24,
+  "selected_symbols": 25,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
     "candidatos": [],
