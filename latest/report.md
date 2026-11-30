@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 30/11/2026 12:56:33 BRT.
+Modo: **paper**. Análise: 30/11/2026 12:57:39 BRT.
 
 Fonte: OK
 Cobertura: 26/26 contratos selecionados.
