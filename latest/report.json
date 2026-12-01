@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1796093610,
+  "analyzed_at": 1796093672,
   "analyzed_symbols": 24,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2725,49 +2725,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.111377,
+      "duration_s": 0.706314,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:53:13.882709+00:00",
+      "finished_at_utc": "2026-12-01T02:54:16.928778+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "46564414381",
-      "started_at_utc": "2026-12-01T02:53:12.771358+00:00",
+      "run_id": "46564535989",
+      "started_at_utc": "2026-12-01T02:54:16.222491+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 15.828028,
+      "duration_s": 15.810573,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:53:29.711429+00:00",
+      "finished_at_utc": "2026-12-01T02:54:32.740039+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "46564414381",
-      "started_at_utc": "2026-12-01T02:53:13.883431+00:00",
+      "run_id": "46564535989",
+      "started_at_utc": "2026-12-01T02:54:16.929490+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.741681,
+      "duration_s": 0.311115,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:53:30.866963+00:00",
-      "phase": "financial_quotes_and_evaluation",
-      "run_attempt": "1",
-      "run_id": "46564414381",
-      "started_at_utc": "2026-12-01T02:53:30.125288+00:00",
-      "status": "OK",
-      "telemetry": "phase_v1"
-    },
-    {
-      "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.166358,
-      "event": "end",
-      "finished_at_utc": "2026-12-01T02:53:30.877888+00:00",
+      "finished_at_utc": "2026-12-01T02:54:33.051242+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "46564414381",
-      "started_at_utc": "2026-12-01T02:53:29.711546+00:00",
+      "run_id": "46564535989",
+      "started_at_utc": "2026-12-01T02:54:32.740145+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -7016,7 +7004,7 @@
       "family": "20066ec55ece444d0a2d",
       "formed_at": 1796093100,
       "id": "20066ec55ece444d0a2d",
-      "last_bar": 1796093580,
+      "last_bar": 1796093640,
       "level": "854.6",
       "lower": "820.5",
       "observations": [
@@ -7025,10 +7013,10 @@
       "preparation_expires_at": 1796094900,
       "reaction_at": 1796093460,
       "reaction_extreme": null,
-      "reason": "",
+      "reason": "PRAZO_ENCERRADO",
       "revision": 1,
       "side": "LONG",
-      "status": "ATIVO",
+      "status": "EXPIRADO",
       "stop": "849.00",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "ZEC_USDT",
@@ -7072,7 +7060,7 @@
           "kind": "CONFIRMADA",
           "reason": "",
           "reference": "864.3",
-          "status": "VALIDA",
+          "status": "ENCERRADA",
           "stop": "849.00",
           "target": "888.7",
           "target_origin": "PROJECAO_DA_FAIXA",
@@ -7634,7 +7622,7 @@
       "family": "24abd525cc258797c636",
       "formed_at": 1796093100,
       "id": "24abd525cc258797c636",
-      "last_bar": 1796093580,
+      "last_bar": 1796093640,
       "level": "820.5",
       "lower": "820.5",
       "observations": [],
@@ -36234,18 +36222,7 @@
   "selected_symbols": 24,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
-    "candidatos": [
-      {
-        "confirmado_em": 1796093520,
-        "contrato": "ZEC_USDT",
-        "direcao": "LONG",
-        "motivos": [
-          "PLANO_FINANCEIRO_INDISPONIVEL"
-        ],
-        "plano": "20066ec55ece444d0a2d",
-        "status": "DESCARTADO"
-      }
-    ],
+    "candidatos": [],
     "modo": "SIMULACAO"
   },
   "source_status": "OK"
