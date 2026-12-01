@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1796093490,
+  "analyzed_at": 1796093553,
   "analyzed_symbols": 24,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2725,37 +2725,49 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.160372,
+      "duration_s": 0.878865,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:51:14.233911+00:00",
+      "finished_at_utc": "2026-12-01T02:52:17.356074+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "46564172203",
-      "started_at_utc": "2026-12-01T02:51:13.073566+00:00",
+      "run_id": "46564296933",
+      "started_at_utc": "2026-12-01T02:52:16.477234+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 15.873098,
+      "duration_s": 15.778012,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:51:30.107702+00:00",
+      "finished_at_utc": "2026-12-01T02:52:33.134778+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "46564172203",
-      "started_at_utc": "2026-12-01T02:51:14.234633+00:00",
+      "run_id": "46564296933",
+      "started_at_utc": "2026-12-01T02:52:17.356796+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.299056,
+      "duration_s": 0.569791,
       "event": "end",
-      "finished_at_utc": "2026-12-01T02:51:30.406874+00:00",
+      "finished_at_utc": "2026-12-01T02:52:34.058518+00:00",
+      "phase": "financial_quotes_and_evaluation",
+      "run_attempt": "1",
+      "run_id": "46564296933",
+      "started_at_utc": "2026-12-01T02:52:33.488732+00:00",
+      "status": "OK",
+      "telemetry": "phase_v1"
+    },
+    {
+      "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
+      "duration_s": 0.933597,
+      "event": "end",
+      "finished_at_utc": "2026-12-01T02:52:34.068488+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "46564172203",
-      "started_at_utc": "2026-12-01T02:51:30.107832+00:00",
+      "run_id": "46564296933",
+      "started_at_utc": "2026-12-01T02:52:33.134918+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -7000,21 +7012,23 @@
       "atr": "11.1844289744232225347515287",
       "detected_at": 1796093100,
       "entry_started_at": 1796093460,
-      "expires_at": 1796095260,
+      "expires_at": 1796093640,
       "family": "20066ec55ece444d0a2d",
       "formed_at": 1796093100,
       "id": "20066ec55ece444d0a2d",
-      "last_bar": 1796093460,
+      "last_bar": 1796093520,
       "level": "854.6",
       "lower": "820.5",
-      "observations": [],
+      "observations": [
+        "VOLUME_M1_PERCENT=59.82596017200967092999649337"
+      ],
       "preparation_expires_at": 1796094900,
       "reaction_at": 1796093460,
       "reaction_extreme": null,
       "reason": "",
-      "revision": 0,
+      "revision": 1,
       "side": "LONG",
-      "status": "POSSIVEL",
+      "status": "ATIVO",
       "stop": "849.00",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "ZEC_USDT",
@@ -7023,15 +7037,46 @@
         "ANTECIPADA": {
           "entry_high": "867.09",
           "entry_low": "861.51",
-          "financial": {},
+          "financial": {
+            "assumptions": [],
+            "mode": "paper",
+            "reasons": [
+              "PLANO_NAO_ATUAL"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "864.3",
-          "status": "AGUARDANDO_CONFIRMACAO",
+          "status": "ENCERRADA",
           "stop": "849.00",
           "target": "888.7",
           "target_origin": "PROJECAO_DA_FAIXA",
           "triggered_at": 1796093460
+        },
+        "CONFIRMADA": {
+          "entry_high": "867.09",
+          "entry_low": "861.51",
+          "financial": {
+            "assumptions": [
+              "FUNDING_FUTURO_MANTIDO_POR_6H",
+              "DESLIZAMENTO_ESTIMADO",
+              "TAXA_SIMULADA_NAO_PESSOAL"
+            ],
+            "mode": "paper",
+            "reasons": [
+              "LOTE_MINIMO_OU_META_EXCEDE_RISCO"
+            ],
+            "status": "BLOQUEADA"
+          },
+          "kind": "CONFIRMADA",
+          "reason": "",
+          "reference": "864.3",
+          "status": "VALIDA",
+          "stop": "849.00",
+          "target": "888.7",
+          "target_origin": "PROJECAO_DA_FAIXA",
+          "triggered_at": 1796093520
         }
       }
     },
@@ -7589,7 +7634,7 @@
       "family": "24abd525cc258797c636",
       "formed_at": 1796093100,
       "id": "24abd525cc258797c636",
-      "last_bar": 1796093460,
+      "last_bar": 1796093520,
       "level": "820.5",
       "lower": "820.5",
       "observations": [],
@@ -36189,7 +36234,18 @@
   "selected_symbols": 24,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
-    "candidatos": [],
+    "candidatos": [
+      {
+        "confirmado_em": 1796093520,
+        "contrato": "ZEC_USDT",
+        "direcao": "LONG",
+        "motivos": [
+          "PLANO_FINANCEIRO_INDISPONIVEL"
+        ],
+        "plano": "20066ec55ece444d0a2d",
+        "status": "DESCARTADO"
+      }
+    ],
     "modo": "SIMULACAO"
   },
   "source_status": "OK"
