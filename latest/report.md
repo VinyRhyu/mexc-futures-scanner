@@ -1,9 +1,9 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 02/12/2026 19:09:33 BRT.
+Modo: **paper**. Análise: 02/12/2026 19:10:48 BRT.
 
-Fonte: OK
-Cobertura: 26/26 contratos selecionados.
+Fonte: PARCIAL
+Cobertura: 24/26 contratos selecionados.
 
 Retorno/risco líquido mínimo: **1:1**.
 
@@ -479,8 +479,8 @@ Alavancagem de simulação: **10x a 20x**.
 | BCH_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | LTC_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | ANTECIPADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
 | LTC_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | CONFIRMADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
-| SHIB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | ANTECIPADA | PLANO_NAO_ATUAL |
-| SHIB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | CONFIRMADA | RETORNO_RISCO_INSUFICIENTE |
+| SHIB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | ANTECIPADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
+| SHIB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | CONFIRMADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
 | HBAR_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | ENA_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | INJ_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -1512,5 +1512,7 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
+- DOT_USDT: MEXC não confirmou sucesso: 510
+- SHIB_USDT: MEXC não confirmou sucesso: 510
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
