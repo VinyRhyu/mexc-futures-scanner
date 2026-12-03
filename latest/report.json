@@ -1,8 +1,13 @@
 {
-  "analyzed_at": 1796279013,
-  "analyzed_symbols": 27,
+  "analyzed_at": 1796279076,
+  "analyzed_symbols": 28,
   "config_fingerprint": "a0c2766956c79181fa62",
-  "diagnostics": [],
+  "diagnostics": [
+    {
+      "reason": "LACUNA_M1_REINICIO_APENAS_FUTURO",
+      "symbol": "SHIB_USDT"
+    }
+  ],
   "excluded": [
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -283,10 +288,6 @@
     {
       "reason": "CLASSIFICACAO_PENDENTE",
       "symbol": "UKOIL_USDT"
-    },
-    {
-      "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
-      "symbol": "SHIB_USDT"
     },
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -2721,37 +2722,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.05483,
+      "duration_s": 1.18955,
       "event": "end",
-      "finished_at_utc": "2026-12-03T06:23:15.345312+00:00",
+      "finished_at_utc": "2026-12-03T06:24:17.123019+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "47049610875",
-      "started_at_utc": "2026-12-03T06:23:14.290508+00:00",
+      "run_id": "47049740441",
+      "started_at_utc": "2026-12-03T06:24:15.933503+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 17.836402,
+      "duration_s": 18.474758,
       "event": "end",
-      "finished_at_utc": "2026-12-03T06:23:33.182444+00:00",
+      "finished_at_utc": "2026-12-03T06:24:35.598633+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "47049610875",
-      "started_at_utc": "2026-12-03T06:23:15.346071+00:00",
+      "run_id": "47049740441",
+      "started_at_utc": "2026-12-03T06:24:17.123899+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.269804,
+      "duration_s": 0.377064,
       "event": "end",
-      "finished_at_utc": "2026-12-03T06:23:33.452342+00:00",
+      "finished_at_utc": "2026-12-03T06:24:35.975785+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "47049610875",
-      "started_at_utc": "2026-12-03T06:23:33.182564+00:00",
+      "run_id": "47049740441",
+      "started_at_utc": "2026-12-03T06:24:35.598751+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -39818,7 +39819,7 @@
       }
     }
   ],
-  "selected_symbols": 27,
+  "selected_symbols": 28,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
     "candidatos": [],
