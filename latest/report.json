@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1796308847,
+  "analyzed_at": 1796308898,
   "analyzed_symbols": 34,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2709,49 +2709,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.159513,
+      "duration_s": 1.041587,
       "event": "end",
-      "finished_at_utc": "2026-12-03T14:40:24.295716+00:00",
+      "finished_at_utc": "2026-12-03T14:41:14.822720+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "47129321087",
-      "started_at_utc": "2026-12-03T14:40:23.136230+00:00",
+      "run_id": "47129491451",
+      "started_at_utc": "2026-12-03T14:41:13.781157+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 22.462232,
+      "duration_s": 22.439523,
       "event": "end",
-      "finished_at_utc": "2026-12-03T14:40:46.758501+00:00",
+      "finished_at_utc": "2026-12-03T14:41:37.262903+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "47129321087",
-      "started_at_utc": "2026-12-03T14:40:24.296323+00:00",
+      "run_id": "47129491451",
+      "started_at_utc": "2026-12-03T14:41:14.823405+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.675814,
+      "duration_s": 0.575616,
       "event": "end",
-      "finished_at_utc": "2026-12-03T14:40:47.869552+00:00",
-      "phase": "financial_quotes_and_evaluation",
-      "run_attempt": "1",
-      "run_id": "47129321087",
-      "started_at_utc": "2026-12-03T14:40:47.193744+00:00",
-      "status": "OK",
-      "telemetry": "phase_v1"
-    },
-    {
-      "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.238851,
-      "event": "end",
-      "finished_at_utc": "2026-12-03T14:40:47.997498+00:00",
+      "finished_at_utc": "2026-12-03T14:41:37.838616+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "47129321087",
-      "started_at_utc": "2026-12-03T14:40:46.758683+00:00",
+      "run_id": "47129491451",
+      "started_at_utc": "2026-12-03T14:41:37.263021+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -8273,7 +8261,7 @@
       "family": "2afca29daf02fbb2b280",
       "formed_at": 1796308200,
       "id": "2afca29daf02fbb2b280",
-      "last_bar": 1796308800,
+      "last_bar": 1796308860,
       "level": "0.03291",
       "lower": "0.03291",
       "observations": [],
@@ -15402,7 +15390,7 @@
       "family": "5f8d14d91be12ed8ec58",
       "formed_at": 1796308200,
       "id": "5f8d14d91be12ed8ec58",
-      "last_bar": 1796308800,
+      "last_bar": 1796308860,
       "level": "0.03896",
       "lower": "0.03291",
       "observations": [
@@ -15411,10 +15399,10 @@
       "preparation_expires_at": 1796310000,
       "reaction_at": 1796308680,
       "reaction_extreme": null,
-      "reason": "",
+      "reason": "PRAZO_ENCERRADO",
       "revision": 1,
       "side": "LONG",
-      "status": "ATIVO",
+      "status": "EXPIRADO",
       "stop": "0.03814",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "STRK_USDT",
@@ -15485,7 +15473,7 @@
           "kind": "CONFIRMADA",
           "reason": "",
           "reference": "0.03965",
-          "status": "VALIDA",
+          "status": "ENCERRADA",
           "stop": "0.03814",
           "target": "0.04501",
           "target_origin": "PROJECAO_DA_FAIXA",
@@ -37713,31 +37701,7 @@
   "selected_symbols": 34,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
-    "candidatos": [
-      {
-        "alavancagem": 10,
-        "alvos_projetados": [
-          "0.04501",
-          "0.04589254901960784313725490196",
-          "0.04677509803921568627450980392",
-          "0.04765764705882352941176470588"
-        ],
-        "confirmado_em": 1796308740,
-        "contrato": "STRK_USDT",
-        "custo_estimado_sobre_posicao_pct": "0.200",
-        "direcao": "LONG",
-        "entrada_maxima": "0.04254253308128544423440453686",
-        "entrada_simulada": "0.04005",
-        "motivos": [],
-        "plano": "5f8d14d91be12ed8ec58",
-        "retorno_sobre_risco": "3.481291243088995897984662029",
-        "risco_estimado_na_margem_pct": "35.00",
-        "roi_liquido_estimado_no_tp1_pct": "121.8451935081148564294631710",
-        "status": "ELEGIVEL_EM_SIMULACAO",
-        "stop": "0.03872835",
-        "tp1": "0.04501"
-      }
-    ],
+    "candidatos": [],
     "modo": "SIMULACAO"
   },
   "source_status": "OK"
