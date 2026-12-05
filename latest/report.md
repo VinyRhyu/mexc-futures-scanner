@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 05/12/2026 16:03:38 BRT.
+Modo: **paper**. Análise: 05/12/2026 16:04:38 BRT.
 
 Fonte: OK
 Cobertura: 36/36 contratos selecionados.
@@ -918,8 +918,8 @@ Alavancagem de simulação: **10x a 20x**.
 | WLD_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | ANTECIPADA | FALHA_DA_FONTE_NESTA_RODADA |
 | WLD_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | CONFIRMADA | FALHA_DA_FONTE_NESTA_RODADA |
 | ADA_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
-| ETC_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | ANTECIPADA | PLANO_NAO_ATUAL |
-| ETC_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | CONFIRMADA | VIAVEL_SIMULADO |
+| ETC_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | ANTECIPADA | PLANO_NAO_ATUAL |
+| ETC_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | CONFIRMADA | VIAVEL_SIMULADO |
 | ZEC_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | AVAX_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | HBAR_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -2093,11 +2093,8 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Sinais próprios com stop de 35% em simulação
 
-0 de 1 candidatos aprovados nesta rodada.
+0 de 0 candidatos aprovados nesta rodada.
 
-| Contrato | Direção | Entrada estimada | SL | TP1 | Retorno/risco | Resultado |
-| --- | --- | --- | --- | --- | --- | --- |
-| ETC_USDT | SHORT | 4.185 | 4.323105 | 4.12 | 0.39 | RETORNO_RISCO_INSUFICIENTE |
 
 ## Diagnósticos
 
