@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 05/12/2026 16:43:41 BRT.
+Modo: **paper**. Análise: 05/12/2026 16:44:42 BRT.
 
 Fonte: OK
 Cobertura: 36/36 contratos selecionados.
@@ -310,7 +310,7 @@ Alavancagem de simulação: **10x a 20x**.
 | SHIB_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | ANTECIPADA | FALHA_DA_FONTE_NESTA_RODADA |
 | SHIB_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | CONFIRMADA | FALHA_DA_FONTE_NESTA_RODADA |
 | AAVE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | ANTECIPADA | PLANO_NAO_ATUAL |
-| AAVE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | CONFIRMADA | VIAVEL_SIMULADO |
+| AAVE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | CONFIRMADA | PRECO_FORA_DO_PLANO |
 | ONDO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | ICP_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | ARB_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -2143,7 +2143,7 @@ Alavancagem de simulação: **10x a 20x**.
 
 | Contrato | Direção | Entrada estimada | SL | TP1 | Retorno/risco | Resultado |
 | --- | --- | --- | --- | --- | --- | --- |
-| AAVE_USDT | SHORT | 74.18 | 76.62794 | 72 | 0.78 | RETORNO_RISCO_INSUFICIENTE |
+| AAVE_USDT | SHORT | indisponível | indisponível | indisponível | indisponível | PLANO_FINANCEIRO_INDISPONIVEL |
 | SUI_USDT | SHORT | 0.5439 | 0.5618487 | 0.5262 | 0.87 | RETORNO_RISCO_INSUFICIENTE |
 
 ## Diagnósticos
