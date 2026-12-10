@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 10/12/2026 05:35:44 BRT.
+Modo: **paper**. Análise: 10/12/2026 05:36:38 BRT.
 
 Fonte: OK
 Cobertura: 28/28 contratos selecionados.
@@ -13,7 +13,7 @@ Alavancagem de simulação: **10x a 20x**.
 
 | Ativo | Padrão | Lado | Estado | Modalidade | Financeiro / motivo |
 | --- | --- | --- | --- | --- | --- |
-| SOL_USDT | ROMPIMENTO_M1_VOLUME | SHORT | POSSIVEL | — | aguardando gatilho |
+| SOL_USDT | ROMPIMENTO_M1_VOLUME | SHORT | POSSIVEL | ANTECIPADA | aguardando gatilho |
 | ALGO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | STRK_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | ANTECIPADA | FALHA_DA_FONTE_NESTA_RODADA |
 | STRK_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | CONFIRMADA | FALHA_DA_FONTE_NESTA_RODADA |
