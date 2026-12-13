@@ -1,9 +1,9 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 13/12/2026 00:28:30 BRT.
+Modo: **paper**. Análise: 13/12/2026 00:29:31 BRT.
 
 Fonte: OK
-Cobertura: 21/21 contratos selecionados.
+Cobertura: 22/22 contratos selecionados.
 
 Retorno/risco líquido mínimo: **1:1**.
 
@@ -1414,5 +1414,6 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
+- BNB_USDT: LACUNA_M1_REINICIO_APENAS_FUTURO
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
