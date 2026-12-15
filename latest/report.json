@@ -1,8 +1,13 @@
 {
-  "analyzed_at": 1797338796,
-  "analyzed_symbols": 26,
+  "analyzed_at": 1797338854,
+  "analyzed_symbols": 27,
   "config_fingerprint": "a0c2766956c79181fa62",
-  "diagnostics": [],
+  "diagnostics": [
+    {
+      "reason": "LACUNA_M1_REINICIO_APENAS_FUTURO",
+      "symbol": "ALGO_USDT"
+    }
+  ],
   "excluded": [
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -111,10 +116,6 @@
     {
       "reason": "CLASSIFICACAO_PENDENTE",
       "symbol": "XAUT_USDT"
-    },
-    {
-      "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
-      "symbol": "ALGO_USDT"
     },
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -2697,37 +2698,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 2.202249,
+      "duration_s": 0.868835,
       "event": "end",
-      "finished_at_utc": "2026-12-15T12:46:17.078433+00:00",
+      "finished_at_utc": "2026-12-15T12:47:16.236280+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "49543198366",
-      "started_at_utc": "2026-12-15T12:46:14.876208+00:00",
+      "run_id": "49543376363",
+      "started_at_utc": "2026-12-15T12:47:15.367469+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 19.126046,
+      "duration_s": 17.789631,
       "event": "end",
-      "finished_at_utc": "2026-12-15T12:46:36.205220+00:00",
+      "finished_at_utc": "2026-12-15T12:47:34.026652+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "49543198366",
-      "started_at_utc": "2026-12-15T12:46:17.079202+00:00",
+      "run_id": "49543376363",
+      "started_at_utc": "2026-12-15T12:47:16.237047+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.36002,
+      "duration_s": 0.435508,
       "event": "end",
-      "finished_at_utc": "2026-12-15T12:46:36.565332+00:00",
+      "finished_at_utc": "2026-12-15T12:47:34.462265+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "49543198366",
-      "started_at_utc": "2026-12-15T12:46:36.205335+00:00",
+      "run_id": "49543376363",
+      "started_at_utc": "2026-12-15T12:47:34.026791+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -8071,7 +8072,7 @@
       "family": "278515c922289da470b1",
       "formed_at": 1797337800,
       "id": "278515c922289da470b1",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "4.725",
       "lower": "4.725",
       "observations": [],
@@ -11434,7 +11435,7 @@
       "family": "42309577854b7e25dfd1",
       "formed_at": 1797337800,
       "id": "42309577854b7e25dfd1",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "60.086",
       "lower": "60.086",
       "observations": [],
@@ -15409,7 +15410,7 @@
       "family": "5d7412183960716ab590",
       "formed_at": 1797337800,
       "id": "5d7412183960716ab590",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "55.51",
       "lower": "55.51",
       "observations": [],
@@ -22368,7 +22369,7 @@
       "family": "963599ede52692ea3cc3",
       "formed_at": 1797338700,
       "id": "963599ede52692ea3cc3",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "4.838",
       "lower": "4.725",
       "observations": [],
@@ -24546,7 +24547,7 @@
       "family": "a33ef2b6186de3f65e62",
       "formed_at": 1797338700,
       "id": "a33ef2b6186de3f65e62",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "4.725",
       "lower": "4.725",
       "observations": [],
@@ -25252,7 +25253,7 @@
       "family": "a825191c17abaf02ff56",
       "formed_at": 1797337800,
       "id": "a825191c17abaf02ff56",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "2.28",
       "lower": "2.28",
       "observations": [],
@@ -30079,7 +30080,7 @@
       "family": "cd549fab3ae7d757afbc",
       "formed_at": 1797337800,
       "id": "cd549fab3ae7d757afbc",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "0.0000034526",
       "lower": "0.0000034526",
       "observations": [],
@@ -32172,7 +32173,7 @@
       "family": "dcd97debcd8cd249ed51",
       "formed_at": 1797337800,
       "id": "dcd97debcd8cd249ed51",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "4.838",
       "lower": "4.725",
       "observations": [],
@@ -33766,7 +33767,7 @@
       "family": "eb5a491b68bf7acfdcff",
       "formed_at": 1797337800,
       "id": "eb5a491b68bf7acfdcff",
-      "last_bar": 1797338760,
+      "last_bar": 1797338820,
       "level": "45203.9",
       "lower": "45203.9",
       "observations": [],
@@ -36131,7 +36132,7 @@
       "variants": {}
     }
   ],
-  "selected_symbols": 26,
+  "selected_symbols": 27,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
     "candidatos": [],
