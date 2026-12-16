@@ -58,7 +58,7 @@
   },
   "journal": [],
   "journal_ids": [],
-  "last_success": 1797397902,
+  "last_success": 1797397959,
   "last_summary_date": "2026-11-23",
   "minute_activation": {
     "AAVE_USDT": 1797140073,
@@ -115,29 +115,29 @@
   },
   "minute_cursors": {
     "AAVE_USDT": 1797397860,
-    "ADA_USDT": 1797397860,
-    "ALGO_USDT": 1797397860,
+    "ADA_USDT": 1797397920,
+    "ALGO_USDT": 1797397920,
     "APE_USDT": 1796337000,
     "APT_USDT": 1796381940,
-    "ARB_USDT": 1797397860,
-    "AVAX_USDT": 1797397860,
+    "ARB_USDT": 1797397920,
+    "AVAX_USDT": 1797397920,
     "BCH_USDT": 1796223540,
-    "BNB_USDT": 1797397860,
-    "BTC_USDT": 1797397860,
+    "BNB_USDT": 1797397920,
+    "BTC_USDT": 1797397920,
     "CKB_USDT": 1796590740,
     "DASH_USDT": 1794499140,
     "DOGE_USDT": 1797397860,
     "DOT_USDT": 1796828340,
     "ENA_USDT": 1797397860,
     "ETC_USDT": 1797263100,
-    "ETH_USDT": 1797397860,
+    "ETH_USDT": 1797397920,
     "FET_USDT": 1796979540,
     "HBAR_USDT": 1797303540,
-    "HYPE_USDT": 1797397860,
+    "HYPE_USDT": 1797397920,
     "ICP_USDT": 1796511600,
     "INJ_USDT": 1797397860,
     "JUP_USDT": 1796513400,
-    "LINK_USDT": 1797397860,
+    "LINK_USDT": 1797397920,
     "LTC_USDT": 1797397860,
     "LUNC_USDT": 1795161540,
     "MOVE_USDT": 1795791600,
@@ -145,24 +145,24 @@
     "ONDO_USDT": 1797397860,
     "ONE_USDT": 1794567540,
     "OP_USDT": 1794754740,
-    "PEPE_USDT": 1797397860,
+    "PEPE_USDT": 1797397920,
     "QNT_USDT": 1797397860,
     "SEI_USDT": 1795887900,
     "SHIB_USDT": 1796559300,
     "SKY_USDT": 1795190340,
     "SOL_USDT": 1797397860,
-    "STRK_USDT": 1797397860,
-    "SUI_USDT": 1797397860,
-    "TAO_USDT": 1797397860,
+    "STRK_USDT": 1797397920,
+    "SUI_USDT": 1797397920,
+    "TAO_USDT": 1797397920,
     "TIA_USDT": 1797373800,
     "TRX_USDT": 1796367540,
-    "UNI_USDT": 1797397860,
+    "UNI_USDT": 1797397920,
     "VIRTUAL_USDT": 1796514300,
-    "WLD_USDT": 1797397860,
+    "WLD_USDT": 1797397920,
     "XLM_USDT": 1797299940,
     "XMR_USDT": 1794393000,
-    "XRP_USDT": 1797397860,
-    "ZEC_USDT": 1797397860,
+    "XRP_USDT": 1797397920,
+    "ZEC_USDT": 1797397920,
     "ZETA_USDT": 1796939940,
     "ZRO_USDT": 1795824900
   },
@@ -733,7 +733,7 @@
           "entry_low": "39.87",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -775,7 +775,12 @@
         "ANTECIPADA": {
           "entry_high": "87.71",
           "entry_low": "87.59",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.58",
@@ -1128,7 +1133,12 @@
         "ANTECIPADA": {
           "entry_high": "0.09765",
           "entry_low": "0.09723",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.09744",
@@ -1433,7 +1443,7 @@
           "entry_low": "39.87",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -1592,10 +1602,8 @@
           "entry_high": "55.90",
           "entry_low": "55.84",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -1612,14 +1620,8 @@
           "entry_high": "55.90",
           "entry_low": "55.84",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -1958,7 +1960,12 @@
         "ANTECIPADA": {
           "entry_high": "90.35",
           "entry_low": "90.15",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "90.25",
@@ -2350,7 +2357,12 @@
         "ANTECIPADA": {
           "entry_high": "2.279",
           "entry_low": "2.271",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.275",
@@ -2464,7 +2476,12 @@
         "ANTECIPADA": {
           "entry_high": "40.70",
           "entry_low": "40.56",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "40.63",
@@ -2809,10 +2826,8 @@
           "entry_high": "2.351",
           "entry_low": "2.344",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -2829,43 +2844,10 @@
           "entry_high": "2.351",
           "entry_low": "2.344",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "base_quantity": "3",
-            "contract_size": "1",
-            "contracts": "3",
-            "costs_usdt": "0.0204816",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "2.351",
-            "entry_low": "2.346",
-            "entry_vwap": "2.347",
-            "evaluated_at": 1797279459,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.0846174",
-            "gain_usdt": "0.0846174",
-            "leverage": 10,
-            "liquidation_estimate": "2.569806811392152957578171679",
-            "loss_fraction": "0.0804816",
-            "loss_usdt": "0.0804816",
-            "margin_usdt": "0.7038",
-            "mode": "paper",
-            "net_rr": "1.051388143376871235164310849",
-            "quote_at": 1797279457,
-            "real_gates": [
-              "TAXA_PESSOAL_NAO_VERIFICADA",
-              "REGRAS_DA_CONTA_NAO_VERIFICADAS"
-            ],
-            "reasons": [],
-            "status": "VIAVEL_SIMULADO",
-            "stop": "2.366",
-            "stop_trigger": "LAST",
-            "target": "2.311",
-            "worst_entry": "2.346"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -3466,7 +3448,12 @@
         "ANTECIPADA": {
           "entry_high": "114.56",
           "entry_low": "114.24",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "114.43",
@@ -3897,7 +3884,12 @@
         "ANTECIPADA": {
           "entry_high": "87.67",
           "entry_low": "87.41",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.54",
@@ -4301,7 +4293,7 @@
           "entry_low": "0.04831",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -4319,7 +4311,7 @@
           "entry_low": "0.04831",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -4797,7 +4789,12 @@
         "ANTECIPADA": {
           "entry_high": "4.572",
           "entry_low": "4.565",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.573",
@@ -5039,7 +5036,12 @@
         "ANTECIPADA": {
           "entry_high": "85.52",
           "entry_low": "85.41",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "85.53",
@@ -5367,10 +5369,8 @@
           "entry_high": "114.84",
           "entry_low": "114.42",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -5387,14 +5387,8 @@
           "entry_high": "114.84",
           "entry_low": "114.42",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -5833,7 +5827,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04503",
           "entry_low": "0.04498",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04504",
@@ -5876,7 +5875,7 @@
           "entry_low": "0.10232",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -5894,7 +5893,7 @@
           "entry_low": "0.10232",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -6075,7 +6074,12 @@
         "ANTECIPADA": {
           "entry_high": "4.697",
           "entry_low": "4.681",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.691",
@@ -6336,7 +6340,12 @@
         "ANTECIPADA": {
           "entry_high": "4.708",
           "entry_low": "4.696",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.703",
@@ -6400,7 +6409,12 @@
         "ANTECIPADA": {
           "entry_high": "56.31",
           "entry_low": "56.20",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "56.27",
@@ -6949,10 +6963,8 @@
           "entry_high": "2.351",
           "entry_low": "2.344",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -6969,43 +6981,10 @@
           "entry_high": "2.351",
           "entry_low": "2.344",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "base_quantity": "3",
-            "contract_size": "1",
-            "contracts": "3",
-            "costs_usdt": "0.0204816",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "2.351",
-            "entry_low": "2.346",
-            "entry_vwap": "2.347",
-            "evaluated_at": 1797279459,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.0846174",
-            "gain_usdt": "0.0846174",
-            "leverage": 10,
-            "liquidation_estimate": "2.569806811392152957578171679",
-            "loss_fraction": "0.0804816",
-            "loss_usdt": "0.0804816",
-            "margin_usdt": "0.7038",
-            "mode": "paper",
-            "net_rr": "1.051388143376871235164310849",
-            "quote_at": 1797279457,
-            "real_gates": [
-              "TAXA_PESSOAL_NAO_VERIFICADA",
-              "REGRAS_DA_CONTA_NAO_VERIFICADAS"
-            ],
-            "reasons": [],
-            "status": "VIAVEL_SIMULADO",
-            "stop": "2.366",
-            "stop_trigger": "LAST",
-            "target": "2.311",
-            "worst_entry": "2.346"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -7415,10 +7394,8 @@
           "entry_high": "0.10197",
           "entry_low": "0.10157",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -7435,14 +7412,8 @@
           "entry_high": "0.10197",
           "entry_low": "0.10157",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -7562,10 +7533,8 @@
           "entry_high": "113.73",
           "entry_low": "113.33",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -7582,14 +7551,8 @@
           "entry_high": "113.73",
           "entry_low": "113.33",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -8194,7 +8157,7 @@
       "family": "1903f7e481a7eeb35275",
       "formed_at": 1797396300,
       "id": "1903f7e481a7eeb35275",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.10055",
       "lower": "0.09891",
       "observations": [],
@@ -8313,7 +8276,12 @@
         "ANTECIPADA": {
           "entry_high": "86.51",
           "entry_low": "86.36",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.49",
@@ -8429,7 +8397,7 @@
           "entry_low": "0.04794",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -8621,7 +8589,12 @@
         "ANTECIPADA": {
           "entry_high": "56.44",
           "entry_low": "56.30",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "56.37",
@@ -9029,7 +9002,12 @@
         "ANTECIPADA": {
           "entry_high": "86.12",
           "entry_low": "85.94",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.08",
@@ -9323,7 +9301,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04665",
           "entry_low": "0.04660",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04665",
@@ -9343,7 +9326,7 @@
       "family": "1d3266c553a202279fda",
       "formed_at": 1797396300,
       "id": "1d3266c553a202279fda",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.1875",
       "lower": "0.1875",
       "observations": [],
@@ -9651,7 +9634,12 @@
         "ANTECIPADA": {
           "entry_high": "87.12",
           "entry_low": "86.98",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.0",
@@ -9757,10 +9745,8 @@
           "entry_high": "2.330",
           "entry_low": "2.327",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -9777,14 +9763,8 @@
           "entry_high": "2.330",
           "entry_low": "2.327",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -10446,7 +10426,12 @@
         "ANTECIPADA": {
           "entry_high": "2.356",
           "entry_low": "2.348",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.352",
@@ -10910,7 +10895,7 @@
       "family": "232a3059263555b4fb19",
       "formed_at": 1797396300,
       "id": "232a3059263555b4fb19",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "1395.07",
       "lower": "1395.07",
       "observations": [],
@@ -11096,7 +11081,12 @@
         "ANTECIPADA": {
           "entry_high": "39.41",
           "entry_low": "39.37",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.37",
@@ -11457,7 +11447,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2019",
           "entry_low": "0.2013",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2016",
@@ -12046,10 +12041,8 @@
           "entry_high": "2.284",
           "entry_low": "2.281",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -12066,14 +12059,8 @@
           "entry_high": "2.284",
           "entry_low": "2.281",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -12279,7 +12266,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10027",
           "entry_low": "0.10007",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10009",
@@ -12318,7 +12310,12 @@
         "ANTECIPADA": {
           "entry_high": "38.48",
           "entry_low": "38.40",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "38.46",
@@ -12910,7 +12907,12 @@
         "ANTECIPADA": {
           "entry_high": "2.372",
           "entry_low": "2.367",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.368",
@@ -13143,7 +13145,12 @@
         "ANTECIPADA": {
           "entry_high": "39.10",
           "entry_low": "39.05",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.04",
@@ -13481,7 +13488,7 @@
           "entry_low": "0.04781",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -13915,7 +13922,7 @@
       "family": "2aa81b5c347c9b22dca3",
       "formed_at": 1797397200,
       "id": "2aa81b5c347c9b22dca3",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "633.04",
       "lower": "623.94",
       "observations": [],
@@ -14157,7 +14164,7 @@
       "family": "2bb6fb5391874986801a",
       "formed_at": 1797397200,
       "id": "2bb6fb5391874986801a",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "3.834",
       "lower": "3.834",
       "observations": [],
@@ -14490,7 +14497,12 @@
         "ANTECIPADA": {
           "entry_high": "87.26",
           "entry_low": "87.06",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.14",
@@ -14607,10 +14619,8 @@
           "entry_high": "55.56",
           "entry_low": "55.40",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -14627,37 +14637,10 @@
           "entry_high": "55.56",
           "entry_low": "55.40",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "0.2",
-            "contract_size": "0.1",
-            "contracts": "2",
-            "costs_usdt": "0.0213548",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "55.56",
-            "entry_low": "55.46",
-            "evaluated_at": 1797347198,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.0967604",
-            "gain_usdt": "0.0967604",
-            "loss_fraction": "0.0953548",
-            "loss_usdt": "0.0953548",
-            "mode": "paper",
-            "net_rr": "1.014740736701246292792811689",
-            "quote_at": 1797347194,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "55.83",
-            "stop_trigger": "LAST",
-            "target": "54.87",
-            "worst_entry": "55.46"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -14939,7 +14922,7 @@
       "family": "2e5dbdf779a7d559e8e0",
       "formed_at": 1797397200,
       "id": "2e5dbdf779a7d559e8e0",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.1875",
       "lower": "0.1875",
       "observations": [],
@@ -15036,10 +15019,8 @@
           "entry_high": "2.325",
           "entry_low": "2.319",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15056,14 +15037,8 @@
           "entry_high": "2.325",
           "entry_low": "2.319",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15133,10 +15108,8 @@
           "entry_high": "39.64",
           "entry_low": "39.56",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15153,14 +15126,8 @@
           "entry_high": "39.64",
           "entry_low": "39.56",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15202,7 +15169,12 @@
         "ANTECIPADA": {
           "entry_high": "2.355",
           "entry_low": "2.350",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.355",
@@ -15413,10 +15385,8 @@
           "entry_high": "39.41",
           "entry_low": "39.36",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15433,14 +15403,8 @@
           "entry_high": "39.41",
           "entry_low": "39.36",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15682,7 +15646,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2025",
           "entry_low": "0.2019",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2022",
@@ -16110,10 +16079,8 @@
           "entry_high": "39.16",
           "entry_low": "39.09",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -16130,14 +16097,8 @@
           "entry_high": "39.16",
           "entry_low": "39.09",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -16682,7 +16643,12 @@
         "ANTECIPADA": {
           "entry_high": "39.54",
           "entry_low": "39.47",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.54",
@@ -16889,7 +16855,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2033",
           "entry_low": "0.2027",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.203",
@@ -17153,10 +17124,8 @@
           "entry_high": "85.56",
           "entry_low": "85.37",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17173,14 +17142,8 @@
           "entry_high": "85.56",
           "entry_low": "85.37",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17222,7 +17185,12 @@
         "ANTECIPADA": {
           "entry_high": "4.649",
           "entry_low": "4.637",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.643",
@@ -17264,10 +17232,8 @@
           "entry_high": "112.02",
           "entry_low": "111.77",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17284,14 +17250,8 @@
           "entry_high": "112.02",
           "entry_low": "111.77",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17362,7 +17322,7 @@
           "entry_low": "0.10308",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17380,7 +17340,7 @@
           "entry_low": "0.10308",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -17669,7 +17629,12 @@
         "ANTECIPADA": {
           "entry_high": "4.789",
           "entry_low": "4.779",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.778",
@@ -17708,7 +17673,12 @@
         "ANTECIPADA": {
           "entry_high": "86.10",
           "entry_low": "86.00",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.0",
@@ -17747,7 +17717,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04508",
           "entry_low": "0.04498",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04503",
@@ -18146,7 +18121,7 @@
           "entry_low": "38.93",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -18603,10 +18578,8 @@
           "entry_high": "0.04466",
           "entry_low": "0.04460",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -18623,14 +18596,8 @@
           "entry_high": "0.04466",
           "entry_low": "0.04460",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -19538,7 +19505,7 @@
           "entry_low": "91.30",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -20847,7 +20814,7 @@
           "entry_low": "2.506",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -20889,7 +20856,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04725",
           "entry_low": "0.04716",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04721",
@@ -20957,7 +20929,7 @@
           "entry_low": "0.10308",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -20975,7 +20947,7 @@
           "entry_low": "0.10308",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -21710,7 +21682,7 @@
           "entry_low": "90.35",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -21883,10 +21855,8 @@
           "entry_high": "4.695",
           "entry_low": "4.682",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -21903,37 +21873,10 @@
           "entry_high": "4.695",
           "entry_low": "4.682",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "2",
-            "contract_size": "1",
-            "contracts": "2",
-            "costs_usdt": "0.0193580",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "4.695",
-            "entry_low": "4.682",
-            "evaluated_at": 1797306571,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.1306420",
-            "gain_usdt": "0.1306420",
-            "loss_fraction": "0.0872272",
-            "loss_usdt": "0.0872272",
-            "mode": "paper",
-            "net_rr": "1.497720894399911954069372856",
-            "quote_at": 1797306570,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "4.661",
-            "stop_trigger": "LAST",
-            "target": "4.770",
-            "worst_entry": "4.695"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -22618,7 +22561,12 @@
         "ANTECIPADA": {
           "entry_high": "84.99",
           "entry_low": "84.77",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "84.88",
@@ -22685,10 +22633,8 @@
           "entry_high": "86.40",
           "entry_low": "86.29",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -22705,14 +22651,8 @@
           "entry_high": "86.40",
           "entry_low": "86.29",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -22807,10 +22747,8 @@
           "entry_high": "0.2013",
           "entry_low": "0.2010",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -22827,14 +22765,8 @@
           "entry_high": "0.2013",
           "entry_low": "0.2010",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -23955,10 +23887,8 @@
           "entry_high": "2.354",
           "entry_low": "2.350",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -23975,14 +23905,8 @@
           "entry_high": "2.354",
           "entry_low": "2.350",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -24534,7 +24458,12 @@
         "ANTECIPADA": {
           "entry_high": "0.1995",
           "entry_low": "0.1992",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.1995",
@@ -24623,7 +24552,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04420",
           "entry_low": "0.04412",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04417",
@@ -25003,7 +24937,7 @@
           "entry_low": "58.00",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -25267,7 +25201,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04534",
           "entry_low": "0.04527",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04529",
@@ -26128,7 +26067,12 @@
         "ANTECIPADA": {
           "entry_high": "57.63",
           "entry_low": "57.58",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "57.57",
@@ -27053,7 +26997,12 @@
         "ANTECIPADA": {
           "entry_high": "86.23",
           "entry_low": "86.12",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.24",
@@ -28475,10 +28424,8 @@
           "entry_high": "0.04739",
           "entry_low": "0.04732",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -28495,14 +28442,8 @@
           "entry_high": "0.04739",
           "entry_low": "0.04732",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -28744,10 +28685,8 @@
           "entry_high": "0.04643",
           "entry_low": "0.04635",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -28764,37 +28703,10 @@
           "entry_high": "0.04643",
           "entry_low": "0.04635",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "200",
-            "contract_size": "100",
-            "contracts": "2",
-            "costs_usdt": "0.01956934400",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "0.04643",
-            "entry_low": "0.04638",
-            "evaluated_at": 1797282218,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0.000044",
-            "gain_fraction": "0.07051465600",
-            "gain_usdt": "0.07051465600",
-            "loss_fraction": "0.06956934400",
-            "loss_usdt": "0.06956934400",
-            "mode": "paper",
-            "net_rr": "1.013588053956639292157189236",
-            "quote_at": 1797282217,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "0.04663",
-            "stop_trigger": "LAST",
-            "target": "0.04593",
-            "worst_entry": "0.04638"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -29012,10 +28924,8 @@
           "entry_high": "55.31",
           "entry_low": "55.17",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -29032,14 +28942,8 @@
           "entry_high": "55.31",
           "entry_low": "55.17",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -29766,7 +29670,12 @@
         "ANTECIPADA": {
           "entry_high": "40.36",
           "entry_low": "40.25",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "40.29",
@@ -30090,7 +29999,7 @@
           "entry_low": "117.32",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -30132,7 +30041,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10114",
           "entry_low": "0.10088",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10089",
@@ -30260,7 +30174,12 @@
         "ANTECIPADA": {
           "entry_high": "2.395",
           "entry_low": "2.391",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.39",
@@ -30330,7 +30249,7 @@
       "family": "5d2efc6944b7ad2dfca0",
       "formed_at": 1797396300,
       "id": "5d2efc6944b7ad2dfca0",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "633.04",
       "lower": "623.94",
       "observations": [],
@@ -30938,7 +30857,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2019",
           "entry_low": "0.2013",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2016",
@@ -31373,7 +31297,7 @@
           "entry_low": "0.04794",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -31490,7 +31414,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10184",
           "entry_low": "0.10140",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10162",
@@ -31840,10 +31769,8 @@
           "entry_high": "0.04466",
           "entry_low": "0.04459",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -31860,37 +31787,10 @@
           "entry_high": "0.04466",
           "entry_low": "0.04459",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "300",
-            "contract_size": "100",
-            "contracts": "3",
-            "costs_usdt": "0.02846500200",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "0.04459",
-            "entry_low": "0.04459",
-            "evaluated_at": 1797388896,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0.000026",
-            "gain_fraction": "0.07953499800",
-            "gain_usdt": "0.07953499800",
-            "loss_fraction": "0.07936960200",
-            "loss_usdt": "0.07936960200",
-            "mode": "paper",
-            "net_rr": "1.002083870850202827021861594",
-            "quote_at": 1797388895,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "0.04442",
-            "stop_trigger": "LAST",
-            "target": "0.04495",
-            "worst_entry": "0.04459"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -32155,7 +32055,12 @@
         "ANTECIPADA": {
           "entry_high": "56.32",
           "entry_low": "56.20",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "56.27",
@@ -32714,7 +32619,7 @@
       "family": "662251154dd03f2985d4",
       "formed_at": 1797396300,
       "id": "662251154dd03f2985d4",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.7431",
       "lower": "0.7431",
       "observations": [],
@@ -33149,7 +33054,12 @@
         "ANTECIPADA": {
           "entry_high": "116.70",
           "entry_low": "116.51",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "116.57",
@@ -33749,7 +33659,12 @@
         "ANTECIPADA": {
           "entry_high": "2.477",
           "entry_low": "2.474",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.477",
@@ -34729,7 +34644,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2012",
           "entry_low": "0.2010",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2013",
@@ -34868,7 +34788,12 @@
         "ANTECIPADA": {
           "entry_high": "2.395",
           "entry_low": "2.391",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.39",
@@ -35536,7 +35461,12 @@
         "ANTECIPADA": {
           "entry_high": "2.513",
           "entry_low": "2.510",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.51",
@@ -36083,10 +36013,8 @@
           "entry_high": "55.94",
           "entry_low": "55.78",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36103,14 +36031,8 @@
           "entry_high": "55.94",
           "entry_low": "55.78",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36154,7 +36076,7 @@
           "entry_low": "58.15",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36421,10 +36343,8 @@
           "entry_high": "4.743",
           "entry_low": "4.733",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36441,14 +36361,8 @@
           "entry_high": "4.743",
           "entry_low": "4.733",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36746,10 +36660,8 @@
           "entry_high": "4.801",
           "entry_low": "4.785",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36766,37 +36678,10 @@
           "entry_high": "4.801",
           "entry_low": "4.785",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "2",
-            "contract_size": "1",
-            "contracts": "2",
-            "costs_usdt": "0.0195680",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "4.792",
-            "entry_low": "4.785",
-            "evaluated_at": 1797326974,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.0924320",
-            "gain_usdt": "0.0924320",
-            "loss_fraction": "0.0894588",
-            "loss_usdt": "0.0894588",
-            "mode": "paper",
-            "net_rr": "1.033235411161339074523691353",
-            "quote_at": 1797326970,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "4.757",
-            "stop_trigger": "LAST",
-            "target": "4.848",
-            "worst_entry": "4.792"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -37172,7 +37057,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10049",
           "entry_low": "0.10025",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10031",
@@ -37331,7 +37221,7 @@
       "family": "756308d42e9def82c4e3",
       "formed_at": 1797396300,
       "id": "756308d42e9def82c4e3",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "62.207",
       "lower": "62.207",
       "observations": [],
@@ -37500,7 +37390,12 @@
         "ANTECIPADA": {
           "entry_high": "4.697",
           "entry_low": "4.681",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.691",
@@ -37567,10 +37462,8 @@
           "entry_high": "39.67",
           "entry_low": "39.63",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -37587,14 +37480,8 @@
           "entry_high": "39.67",
           "entry_low": "39.63",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -37664,10 +37551,8 @@
           "entry_high": "4.743",
           "entry_low": "4.732",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -37684,14 +37569,8 @@
           "entry_high": "4.743",
           "entry_low": "4.732",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -37922,7 +37801,12 @@
         "ANTECIPADA": {
           "entry_high": "84.99",
           "entry_low": "84.77",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "84.88",
@@ -38344,10 +38228,8 @@
           "entry_high": "4.725",
           "entry_low": "4.715",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -38364,37 +38246,10 @@
           "entry_high": "4.725",
           "entry_low": "4.715",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "2",
-            "contract_size": "1",
-            "contracts": "2",
-            "costs_usdt": "0.019392800",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "4.723",
-            "entry_low": "4.715",
-            "evaluated_at": 1797384937,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0.000000",
-            "gain_fraction": "0.076607200",
-            "gain_usdt": "0.076607200",
-            "loss_fraction": "0.073302800",
-            "loss_usdt": "0.073302800",
-            "mode": "paper",
-            "net_rr": "1.045078769160250358785748975",
-            "quote_at": 1797384935,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "4.696",
-            "stop_trigger": "LAST",
-            "target": "4.771",
-            "worst_entry": "4.723"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -38784,7 +38639,12 @@
         "ANTECIPADA": {
           "entry_high": "2.352",
           "entry_low": "2.348",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.352",
@@ -39722,7 +39582,12 @@
         "ANTECIPADA": {
           "entry_high": "113.31",
           "entry_low": "113.05",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "113.31",
@@ -40044,7 +39909,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04475",
           "entry_low": "0.04464",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04471",
@@ -40083,7 +39953,12 @@
         "ANTECIPADA": {
           "entry_high": "2.472",
           "entry_low": "2.466",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.469",
@@ -40289,10 +40164,8 @@
           "entry_high": "2.338",
           "entry_low": "2.333",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -40309,14 +40182,8 @@
           "entry_high": "2.338",
           "entry_low": "2.333",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -40583,7 +40450,12 @@
         "ANTECIPADA": {
           "entry_high": "86.10",
           "entry_low": "86.00",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.0",
@@ -41124,7 +40996,12 @@
         "ANTECIPADA": {
           "entry_high": "40.70",
           "entry_low": "40.56",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "40.63",
@@ -41616,7 +41493,12 @@
         "ANTECIPADA": {
           "entry_high": "39.67",
           "entry_low": "39.63",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.68",
@@ -42825,7 +42707,7 @@
       "family": "867683484f20347dab5e",
       "formed_at": 1797396300,
       "id": "867683484f20347dab5e",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "1411.24",
       "lower": "1395.07",
       "observations": [],
@@ -42991,10 +42873,8 @@
           "entry_high": "4.768",
           "entry_low": "4.759",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -43011,37 +42891,10 @@
           "entry_high": "4.768",
           "entry_low": "4.759",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "2",
-            "contract_size": "1",
-            "contracts": "2",
-            "costs_usdt": "0.019767872",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "4.768",
-            "entry_low": "4.759",
-            "evaluated_at": 1797358175,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0.000027",
-            "gain_fraction": "0.092232128",
-            "gain_usdt": "0.092232128",
-            "loss_fraction": "0.087659872",
-            "loss_usdt": "0.087659872",
-            "mode": "paper",
-            "net_rr": "1.052159054031016609287314497",
-            "quote_at": 1797358171,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "4.734",
-            "stop_trigger": "LAST",
-            "target": "4.824",
-            "worst_entry": "4.768"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -43151,7 +43004,7 @@
       "family": "8799fa38640790d1ed47",
       "formed_at": 1797396300,
       "id": "8799fa38640790d1ed47",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.535",
       "lower": "0.535",
       "observations": [],
@@ -43989,7 +43842,12 @@
         "ANTECIPADA": {
           "entry_high": "39.78",
           "entry_low": "39.75",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.74",
@@ -44670,7 +44528,12 @@
         "ANTECIPADA": {
           "entry_high": "86.23",
           "entry_low": "86.11",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.24",
@@ -44834,7 +44697,12 @@
         "ANTECIPADA": {
           "entry_high": "109.80",
           "entry_low": "109.53",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "109.71",
@@ -45014,7 +44882,7 @@
           "entry_low": "117.33",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45059,10 +44927,8 @@
           "entry_high": "55.94",
           "entry_low": "55.78",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45079,14 +44945,8 @@
           "entry_high": "55.94",
           "entry_low": "55.78",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45203,7 +45063,12 @@
         "ANTECIPADA": {
           "entry_high": "114.73",
           "entry_low": "114.43",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "114.58",
@@ -45245,10 +45110,8 @@
           "entry_high": "55.26",
           "entry_low": "55.17",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45265,14 +45128,8 @@
           "entry_high": "55.26",
           "entry_low": "55.17",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45550,7 +45407,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2037",
           "entry_low": "0.2034",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2034",
@@ -45900,7 +45762,12 @@
         "ANTECIPADA": {
           "entry_high": "55.52",
           "entry_low": "55.43",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.45",
@@ -46200,10 +46067,8 @@
           "entry_high": "2.325",
           "entry_low": "2.319",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -46220,14 +46085,8 @@
           "entry_high": "2.325",
           "entry_low": "2.319",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -46269,7 +46128,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2018",
           "entry_low": "0.2015",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2015",
@@ -46408,7 +46272,12 @@
         "ANTECIPADA": {
           "entry_high": "57.07",
           "entry_low": "56.98",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "57.04",
@@ -47071,7 +46940,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04755",
           "entry_low": "0.04752",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04751",
@@ -47180,7 +47054,7 @@
       "family": "93a238c6e4694d6ba27c",
       "formed_at": 1797397200,
       "id": "93a238c6e4694d6ba27c",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "3.887",
       "lower": "3.834",
       "observations": [],
@@ -47249,7 +47123,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10113",
           "entry_low": "0.10087",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10089",
@@ -47357,7 +47236,12 @@
         "ANTECIPADA": {
           "entry_high": "2.351",
           "entry_low": "2.347",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.352",
@@ -47902,10 +47786,8 @@
           "entry_high": "55.67",
           "entry_low": "55.57",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -47922,14 +47804,8 @@
           "entry_high": "55.67",
           "entry_low": "55.57",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -47996,7 +47872,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10494",
           "entry_low": "0.10449",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10471",
@@ -48207,7 +48088,12 @@
         "ANTECIPADA": {
           "entry_high": "4.855",
           "entry_low": "4.844",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.844",
@@ -48726,7 +48612,12 @@
         "ANTECIPADA": {
           "entry_high": "115.58",
           "entry_low": "115.33",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "115.47",
@@ -48793,10 +48684,8 @@
           "entry_high": "85.56",
           "entry_low": "85.37",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -48813,14 +48702,8 @@
           "entry_high": "85.56",
           "entry_low": "85.37",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -50202,10 +50085,8 @@
           "entry_high": "55.65",
           "entry_low": "55.57",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -50222,14 +50103,8 @@
           "entry_high": "55.65",
           "entry_low": "55.57",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -50323,7 +50198,7 @@
           "entry_low": "0.04780",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -50443,10 +50318,8 @@
           "entry_high": "0.10008",
           "entry_low": "0.09986",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -50463,14 +50336,8 @@
           "entry_high": "0.10008",
           "entry_low": "0.09986",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -51352,7 +51219,7 @@
           "entry_low": "115.80",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -51890,7 +51757,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10049",
           "entry_low": "0.10028",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10031",
@@ -52482,10 +52354,8 @@
           "entry_high": "2.271",
           "entry_low": "2.267",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -52502,14 +52372,8 @@
           "entry_high": "2.271",
           "entry_low": "2.267",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -52785,10 +52649,8 @@
           "entry_high": "0.10197",
           "entry_low": "0.10157",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -52805,14 +52667,8 @@
           "entry_high": "0.10197",
           "entry_low": "0.10157",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -53221,7 +53077,12 @@
         "ANTECIPADA": {
           "entry_high": "0.1996",
           "entry_low": "0.1992",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.1995",
@@ -53477,10 +53338,8 @@
           "entry_high": "4.636",
           "entry_low": "4.628",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -53497,37 +53356,10 @@
           "entry_high": "4.636",
           "entry_low": "4.628",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "2",
-            "contract_size": "1",
-            "contracts": "2",
-            "costs_usdt": "0.0191720",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "4.632",
-            "entry_low": "4.628",
-            "evaluated_at": 1797303037,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.0728280",
-            "gain_usdt": "0.0728280",
-            "loss_fraction": "0.0690868",
-            "loss_usdt": "0.0690868",
-            "mode": "paper",
-            "net_rr": "1.054152167997359842980135134",
-            "quote_at": 1797303034,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "4.607",
-            "stop_trigger": "LAST",
-            "target": "4.678",
-            "worst_entry": "4.632"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -53642,7 +53474,12 @@
         "ANTECIPADA": {
           "entry_high": "113.50",
           "entry_low": "113.23",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "113.41",
@@ -54133,10 +53970,8 @@
           "entry_high": "2.378",
           "entry_low": "2.372",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -54153,37 +53988,10 @@
           "entry_high": "2.378",
           "entry_low": "2.372",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "3",
-            "contract_size": "1",
-            "contracts": "3",
-            "costs_usdt": "0.0205770",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "2.378",
-            "entry_low": "2.372",
-            "evaluated_at": 1797272553,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.1865850",
-            "gain_usdt": "0.1865850",
-            "loss_fraction": "0.0835770",
-            "loss_usdt": "0.0835770",
-            "mode": "paper",
-            "net_rr": "2.232492192828170429663663448",
-            "quote_at": 1797272549,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "2.393",
-            "stop_trigger": "LAST",
-            "target": "2.303",
-            "worst_entry": "2.372"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -54204,7 +54012,7 @@
       "family": "a6d9a89736a933edeaba",
       "formed_at": 1797397200,
       "id": "a6d9a89736a933edeaba",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.7431",
       "lower": "0.7431",
       "observations": [],
@@ -54703,7 +54511,7 @@
           "entry_low": "90.34",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -55523,10 +55331,8 @@
           "entry_high": "0.2046",
           "entry_low": "0.2044",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -55543,14 +55349,8 @@
           "entry_high": "0.2046",
           "entry_low": "0.2044",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -56219,7 +56019,7 @@
       "family": "aca7ebecb16a0ba5b7fd",
       "formed_at": 1797397200,
       "id": "aca7ebecb16a0ba5b7fd",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "623.94",
       "lower": "623.94",
       "observations": [],
@@ -56905,7 +56705,12 @@
         "ANTECIPADA": {
           "entry_high": "2.280",
           "entry_low": "2.277",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.281",
@@ -56950,7 +56755,7 @@
       "family": "af2db65b9a01e6d61f9f",
       "formed_at": 1797396300,
       "id": "af2db65b9a01e6d61f9f",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "623.94",
       "lower": "623.94",
       "observations": [],
@@ -57177,7 +56982,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04755",
           "entry_low": "0.04752",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04751",
@@ -57441,7 +57251,12 @@
         "ANTECIPADA": {
           "entry_high": "4.750",
           "entry_low": "4.730",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.74",
@@ -57982,7 +57797,7 @@
           "entry_low": "116.05",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -58149,7 +57964,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04498",
           "entry_low": "0.04493",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04492",
@@ -58364,7 +58184,7 @@
           "entry_low": "0.04831",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -58382,7 +58202,7 @@
           "entry_low": "0.04831",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -58549,7 +58369,7 @@
       "family": "b46a413c63748c38fed0",
       "formed_at": 1797396300,
       "id": "b46a413c63748c38fed0",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.5395",
       "lower": "0.535",
       "observations": [],
@@ -59006,7 +58826,7 @@
           "entry_low": "57.54",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -59175,7 +58995,7 @@
           "entry_low": "0.10378",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -59470,7 +59290,12 @@
         "ANTECIPADA": {
           "entry_high": "86.51",
           "entry_low": "86.36",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "86.49",
@@ -59699,7 +59524,7 @@
           "entry_low": "39.35",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -59717,7 +59542,7 @@
           "entry_low": "39.35",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -59859,7 +59684,12 @@
         "ANTECIPADA": {
           "entry_high": "87.19",
           "entry_low": "86.91",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.05",
@@ -60012,7 +59842,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2042",
           "entry_low": "0.2037",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2039",
@@ -60132,7 +59967,7 @@
       "family": "b9e50397702bc84be2a0",
       "formed_at": 1797397200,
       "id": "b9e50397702bc84be2a0",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.1907",
       "lower": "0.1875",
       "observations": [],
@@ -60420,7 +60255,12 @@
         "ANTECIPADA": {
           "entry_high": "113.31",
           "entry_low": "113.05",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "113.31",
@@ -60648,7 +60488,12 @@
         "ANTECIPADA": {
           "entry_high": "2.513",
           "entry_low": "2.509",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.51",
@@ -60687,7 +60532,12 @@
         "ANTECIPADA": {
           "entry_high": "0.09934",
           "entry_low": "0.09913",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.09932",
@@ -61184,7 +61034,12 @@
         "ANTECIPADA": {
           "entry_high": "55.15",
           "entry_low": "55.10",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.16",
@@ -61223,7 +61078,12 @@
         "ANTECIPADA": {
           "entry_high": "113.15",
           "entry_low": "112.72",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "112.98",
@@ -61262,7 +61122,12 @@
         "ANTECIPADA": {
           "entry_high": "39.53",
           "entry_low": "39.39",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.46",
@@ -61542,7 +61407,7 @@
           "entry_low": "57.54",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -61623,7 +61488,12 @@
         "ANTECIPADA": {
           "entry_high": "4.725",
           "entry_low": "4.709",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.717",
@@ -62164,10 +62034,8 @@
           "entry_high": "39.15",
           "entry_low": "39.01",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -62184,14 +62052,8 @@
           "entry_high": "39.15",
           "entry_low": "39.01",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -62353,7 +62215,7 @@
       "family": "c267fc5d5d816682d48c",
       "formed_at": 1797396300,
       "id": "c267fc5d5d816682d48c",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.1907",
       "lower": "0.1875",
       "observations": [],
@@ -62497,7 +62359,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04475",
           "entry_low": "0.04465",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04471",
@@ -63231,7 +63098,12 @@
         "ANTECIPADA": {
           "entry_high": "40.79",
           "entry_low": "40.72",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "40.72",
@@ -63592,10 +63464,8 @@
           "entry_high": "0.2016",
           "entry_low": "0.2014",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -63612,14 +63482,8 @@
           "entry_high": "0.2016",
           "entry_low": "0.2014",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -63705,7 +63569,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2025",
           "entry_low": "0.2019",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.2022",
@@ -64708,10 +64577,8 @@
           "entry_high": "39.16",
           "entry_low": "39.09",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -64728,14 +64595,8 @@
           "entry_high": "39.16",
           "entry_low": "39.09",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -64974,7 +64835,12 @@
         "ANTECIPADA": {
           "entry_high": "87.71",
           "entry_low": "87.59",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.58",
@@ -65491,10 +65357,8 @@
           "entry_high": "0.2042",
           "entry_low": "0.2041",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -65511,14 +65375,8 @@
           "entry_high": "0.2042",
           "entry_low": "0.2041",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -66228,7 +66086,12 @@
         "ANTECIPADA": {
           "entry_high": "89.47",
           "entry_low": "89.36",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "89.47",
@@ -66456,7 +66319,12 @@
         "ANTECIPADA": {
           "entry_high": "87.61",
           "entry_low": "87.39",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.5",
@@ -66498,10 +66366,8 @@
           "entry_high": "0.2046",
           "entry_low": "0.2044",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -66518,14 +66384,8 @@
           "entry_high": "0.2046",
           "entry_low": "0.2044",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -66706,7 +66566,12 @@
         "ANTECIPADA": {
           "entry_high": "4.819",
           "entry_low": "4.806",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.81",
@@ -67042,7 +66907,12 @@
         "ANTECIPADA": {
           "entry_high": "0.10183",
           "entry_low": "0.10141",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.10162",
@@ -67225,7 +67095,12 @@
         "ANTECIPADA": {
           "entry_high": "2.293",
           "entry_low": "2.287",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.29",
@@ -67505,7 +67380,12 @@
         "ANTECIPADA": {
           "entry_high": "0.09707",
           "entry_low": "0.09684",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.09686",
@@ -67864,7 +67744,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04445",
           "entry_low": "0.04435",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.0444",
@@ -68040,7 +67925,12 @@
         "ANTECIPADA": {
           "entry_high": "57.09",
           "entry_low": "56.98",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "57.04",
@@ -68285,10 +68175,8 @@
           "entry_high": "0.04739",
           "entry_low": "0.04732",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -68305,14 +68193,8 @@
           "entry_high": "0.04739",
           "entry_low": "0.04732",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -68665,7 +68547,12 @@
         "ANTECIPADA": {
           "entry_high": "89.51",
           "entry_low": "89.41",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "89.52",
@@ -68983,7 +68870,7 @@
           "entry_low": "117.62",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -69001,7 +68888,7 @@
           "entry_low": "117.62",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -69140,10 +69027,8 @@
           "entry_high": "114.83",
           "entry_low": "114.43",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -69160,14 +69045,8 @@
           "entry_high": "114.83",
           "entry_low": "114.43",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -69519,7 +69398,7 @@
           "entry_low": "0.10377",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -69586,7 +69465,12 @@
         "ANTECIPADA": {
           "entry_high": "56.59",
           "entry_low": "56.47",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "56.53",
@@ -69625,7 +69509,12 @@
         "ANTECIPADA": {
           "entry_high": "55.98",
           "entry_low": "55.89",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.91",
@@ -69992,7 +69881,12 @@
         "ANTECIPADA": {
           "entry_high": "55.71",
           "entry_low": "55.63",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.71",
@@ -70120,7 +70014,12 @@
         "ANTECIPADA": {
           "entry_high": "4.725",
           "entry_low": "4.709",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.717",
@@ -70262,7 +70161,12 @@
         "ANTECIPADA": {
           "entry_high": "39.87",
           "entry_low": "39.79",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.83",
@@ -70376,7 +70280,12 @@
         "ANTECIPADA": {
           "entry_high": "2.259",
           "entry_low": "2.257",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "2.26",
@@ -70565,7 +70474,12 @@
         "ANTECIPADA": {
           "entry_high": "4.855",
           "entry_low": "4.844",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.844",
@@ -70756,7 +70670,7 @@
           "entry_low": "2.529",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -71282,7 +71196,12 @@
         "ANTECIPADA": {
           "entry_high": "90.16",
           "entry_low": "90.07",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "90.06",
@@ -71596,7 +71515,12 @@
         "ANTECIPADA": {
           "entry_high": "116.70",
           "entry_low": "116.51",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "116.57",
@@ -72016,7 +71940,12 @@
         "ANTECIPADA": {
           "entry_high": "4.813",
           "entry_low": "4.805",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "4.804",
@@ -72130,7 +72059,12 @@
         "ANTECIPADA": {
           "entry_high": "55.90",
           "entry_low": "55.82",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.83",
@@ -72955,7 +72889,12 @@
         "ANTECIPADA": {
           "entry_high": "55.57",
           "entry_low": "55.50",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "55.5",
@@ -73264,7 +73203,7 @@
       "family": "e6dd0f520bc8ebd531c1",
       "formed_at": 1797397200,
       "id": "e6dd0f520bc8ebd531c1",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.5395",
       "lower": "0.5348",
       "observations": [],
@@ -73510,10 +73449,8 @@
           "entry_high": "88.01",
           "entry_low": "87.82",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -73530,37 +73467,10 @@
           "entry_high": "88.01",
           "entry_low": "87.82",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "0.19",
-            "contract_size": "0.01",
-            "contracts": "19",
-            "costs_usdt": "0.02770846",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "88.01",
-            "entry_low": "88.01",
-            "evaluated_at": 1797266072,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0",
-            "gain_fraction": "0.09971010",
-            "gain_usdt": "0.09971010",
-            "loss_fraction": "0.09800846",
-            "loss_usdt": "0.09800846",
-            "mode": "paper",
-            "net_rr": "1.017362174653086070324949499",
-            "quote_at": 1797266068,
             "reasons": [
-              "PRECO_FORA_DO_PLANO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "88.38",
-            "stop_trigger": "LAST",
-            "target": "87.34",
-            "worst_entry": "88.01"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -73602,7 +73512,7 @@
           "entry_low": "2.506",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -73735,7 +73645,7 @@
           "entry_low": "0.04739",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -73991,7 +73901,12 @@
         "ANTECIPADA": {
           "entry_high": "39.10",
           "entry_low": "39.05",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.04",
@@ -74250,10 +74165,8 @@
           "entry_high": "41.79",
           "entry_low": "41.71",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -74270,37 +74183,10 @@
           "entry_high": "41.79",
           "entry_low": "41.71",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "base_quantity": "0.24",
-            "contract_size": "0.01",
-            "contracts": "24",
-            "costs_usdt": "0.0219028056",
-            "daily_goal_fraction": "0.60",
-            "daily_goal_reachable_in_one_trade": false,
-            "entry_high": "41.79",
-            "entry_low": "41.71",
-            "evaluated_at": 1797388479,
-            "fee_rate": "0.0006",
-            "funding_cost_rate": "0.000011",
-            "gain_fraction": "0.2396971944",
-            "gain_usdt": "0.2396971944",
-            "loss_fraction": "0.0961012056",
-            "loss_usdt": "0.0961012056",
-            "mode": "paper",
-            "net_rr": "2.494216309810789720207214549",
-            "quote_at": 1797388475,
             "reasons": [
-              "EXECUCAO_FORA_DA_FAIXA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
-            "status": "BLOQUEADA",
-            "stop": "41.48",
-            "stop_trigger": "LAST",
-            "target": "42.88",
-            "worst_entry": "41.79"
+            "status": "BLOQUEADA"
           },
           "kind": "CONFIRMADA",
           "reason": "",
@@ -74672,7 +74558,7 @@
           "entry_low": "0.10232",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -74690,7 +74576,7 @@
           "entry_low": "0.10232",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -75352,10 +75238,8 @@
           "entry_high": "113.31",
           "entry_low": "113.17",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -75372,14 +75256,8 @@
           "entry_high": "113.31",
           "entry_low": "113.17",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -75971,7 +75849,12 @@
         "ANTECIPADA": {
           "entry_high": "85.87",
           "entry_low": "85.63",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "85.75",
@@ -76030,7 +75913,7 @@
       "family": "ef792ec28bbc04d1ff0d",
       "formed_at": 1797397200,
       "id": "ef792ec28bbc04d1ff0d",
-      "last_bar": 1797397860,
+      "last_bar": 1797397920,
       "level": "0.5348",
       "lower": "0.5348",
       "observations": [],
@@ -76174,7 +76057,12 @@
         "ANTECIPADA": {
           "entry_high": "0.2033",
           "entry_low": "0.2027",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.203",
@@ -76944,7 +76832,12 @@
         "ANTECIPADA": {
           "entry_high": "39.53",
           "entry_low": "39.39",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "39.46",
@@ -77008,7 +76901,12 @@
         "ANTECIPADA": {
           "entry_high": "85.53",
           "entry_low": "85.41",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "85.53",
@@ -77100,10 +76998,8 @@
           "entry_high": "56.04",
           "entry_low": "55.97",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -77120,14 +77016,8 @@
           "entry_high": "56.04",
           "entry_low": "55.97",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "CUSTO_RELATIVO_ELEVADO"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -78033,7 +77923,12 @@
         "ANTECIPADA": {
           "entry_high": "87.67",
           "entry_low": "87.41",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "87.54",
@@ -78665,7 +78560,12 @@
         "ANTECIPADA": {
           "entry_high": "114.74",
           "entry_low": "114.42",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "114.58",
@@ -80092,7 +79992,7 @@
           "entry_low": "116.07",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -80361,7 +80261,7 @@
           "entry_low": "117.73",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -80431,10 +80331,8 @@
           "entry_high": "113.31",
           "entry_low": "113.16",
           "financial": {
-            "assumptions": [],
-            "mode": "paper",
             "reasons": [
-              "PLANO_NAO_ATUAL"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -80451,14 +80349,8 @@
           "entry_high": "113.31",
           "entry_low": "113.16",
           "financial": {
-            "assumptions": [
-              "FUNDING_FUTURO_MANTIDO_POR_6H",
-              "DESLIZAMENTO_ESTIMADO",
-              "TAXA_SIMULADA_NAO_PESSOAL"
-            ],
-            "mode": "paper",
             "reasons": [
-              "RETORNO_RISCO_INSUFICIENTE"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -80650,7 +80542,12 @@
         "ANTECIPADA": {
           "entry_high": "0.04483",
           "entry_low": "0.04473",
-          "financial": {},
+          "financial": {
+            "reasons": [
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
+            ],
+            "status": "BLOQUEADA"
+          },
           "kind": "ANTECIPADA",
           "reason": "",
           "reference": "0.04478",
@@ -81068,7 +80965,7 @@
     }
   },
   "schema_version": 1,
-  "source_status": "OK",
+  "source_status": "PARCIAL",
   "wallet": {
     "balance": "1",
     "pause_until": 0,
