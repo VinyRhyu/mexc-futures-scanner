@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1797624638,
+  "analyzed_at": 1797624677,
   "analyzed_symbols": 28,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2701,49 +2701,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 2.245823,
+      "duration_s": 0.863678,
       "event": "end",
-      "finished_at_utc": "2026-12-18T20:10:18.015855+00:00",
+      "finished_at_utc": "2026-12-18T20:10:59.542809+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "50378659745",
-      "started_at_utc": "2026-12-18T20:10:15.770057+00:00",
+      "run_id": "50378803920",
+      "started_at_utc": "2026-12-18T20:10:58.679155+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 18.464606,
+      "duration_s": 18.427171,
       "event": "end",
-      "finished_at_utc": "2026-12-18T20:10:36.481565+00:00",
+      "finished_at_utc": "2026-12-18T20:11:17.971000+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "50378659745",
-      "started_at_utc": "2026-12-18T20:10:18.016990+00:00",
+      "run_id": "50378803920",
+      "started_at_utc": "2026-12-18T20:10:59.543859+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.78635,
+      "duration_s": 0.473363,
       "event": "end",
-      "finished_at_utc": "2026-12-18T20:10:37.779021+00:00",
-      "phase": "financial_quotes_and_evaluation",
-      "run_attempt": "1",
-      "run_id": "50378659745",
-      "started_at_utc": "2026-12-18T20:10:36.992676+00:00",
-      "status": "OK",
-      "telemetry": "phase_v1"
-    },
-    {
-      "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.30962,
-      "event": "end",
-      "finished_at_utc": "2026-12-18T20:10:37.791307+00:00",
+      "finished_at_utc": "2026-12-18T20:11:18.444511+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "50378659745",
-      "started_at_utc": "2026-12-18T20:10:36.481701+00:00",
+      "run_id": "50378803920",
+      "started_at_utc": "2026-12-18T20:11:17.971169+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -19759,10 +19747,10 @@
       "preparation_expires_at": 1797625800,
       "reaction_at": 1797624480,
       "reaction_extreme": null,
-      "reason": "",
+      "reason": "PRAZO_ENCERRADO",
       "revision": 1,
       "side": "LONG",
-      "status": "ATIVO",
+      "status": "EXPIRADO",
       "stop": "665.26",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "ZEC_USDT",
@@ -19806,7 +19794,7 @@
           "kind": "CONFIRMADA",
           "reason": "",
           "reference": "669.62",
-          "status": "VALIDA",
+          "status": "ENCERRADA",
           "stop": "665.26",
           "target": "671.25",
           "target_origin": "PIVO_CONHECIDO",
@@ -30298,10 +30286,10 @@
       "preparation_expires_at": 1797624900,
       "reaction_at": 1797624480,
       "reaction_extreme": null,
-      "reason": "",
+      "reason": "PRAZO_ENCERRADO",
       "revision": 1,
       "side": "LONG",
-      "status": "ATIVO",
+      "status": "EXPIRADO",
       "stop": "665.74",
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "ZEC_USDT",
@@ -30345,7 +30333,7 @@
           "kind": "CONFIRMADA",
           "reason": "",
           "reference": "669.62",
-          "status": "VALIDA",
+          "status": "ENCERRADA",
           "stop": "665.74",
           "target": "671.24",
           "target_origin": "PIVO_CONHECIDO",
@@ -50323,18 +50311,7 @@
   "selected_symbols": 28,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
-    "candidatos": [
-      {
-        "confirmado_em": 1797624540,
-        "contrato": "ZEC_USDT",
-        "direcao": "LONG",
-        "motivos": [
-          "PLANO_FINANCEIRO_INDISPONIVEL"
-        ],
-        "plano": "8e778f760eb28d8ff777",
-        "status": "DESCARTADO"
-      }
-    ],
+    "candidatos": [],
     "modo": "SIMULACAO"
   },
   "source_status": "OK"
