@@ -1289,7 +1289,7 @@
     {
       "decision": 1797544800,
       "entry_at": 1797548400,
-      "status": "REGISTRADO",
+      "status": "ENTRADA_SIMULADA",
       "observed_at": 1797547603,
       "symbol": "WLD_USDT",
       "side": -1,
@@ -1303,11 +1303,59 @@
         "maintenanceMarginRate": "0.0023",
         "liquidationFeeRate": "0"
       }
+    },
+    {
+      "decision": 1797552000,
+      "entry_at": 1797555600,
+      "status": "PERDIDO_POR_ATRASO"
+    },
+    {
+      "decision": 1797559200,
+      "entry_at": 1797562800,
+      "status": "REGISTRADO",
+      "observed_at": 1797560056,
+      "symbol": "LINK_USDT",
+      "side": -1,
+      "stop_distance": 0.055,
+      "score": 1.0881720321275137,
+      "contract": {
+        "priceUnit": "0.001",
+        "contractSize": "0.1",
+        "volUnit": "1",
+        "minVol": "1",
+        "maintenanceMarginRate": "0.0023",
+        "liquidationFeeRate": "0.0002"
+      }
     }
   ],
   "trades": [],
-  "position": null,
+  "position": {
+    "decision": 1797544800,
+    "entry_at": 1797548400,
+    "status": "REGISTRADO",
+    "observed_at": 1797547603,
+    "symbol": "WLD_USDT",
+    "side": -1,
+    "stop_distance": 0.055,
+    "score": 1.786961325631801,
+    "contract": {
+      "priceUnit": "0.0001",
+      "contractSize": "1",
+      "volUnit": "1",
+      "minVol": "1",
+      "maintenanceMarginRate": "0.0023",
+      "liquidationFeeRate": "0"
+    },
+    "entry": 0.2255,
+    "stop": 0.23800000000000002,
+    "target": 0.2031,
+    "contracts": 607.0,
+    "tick": 0.0001,
+    "notional": 136.8785,
+    "maintenance_and_liquidation_fee": 0.0023,
+    "marked_hours": 3
+  },
   "balance": 1000.0,
-  "peak": 1000.0,
-  "max_drawdown": 0.0
+  "peak": 1002.08179755,
+  "max_drawdown": 0.004491740212430595
 }
