@@ -1,9 +1,9 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 19/12/2026 04:17:51 BRT.
+Modo: **paper**. Análise: 19/12/2026 04:19:00 BRT.
 
-Fonte: PARCIAL
-Cobertura: 16/27 contratos selecionados.
+Fonte: OK
+Cobertura: 27/27 contratos selecionados.
 
 Retorno/risco líquido mínimo: **1:1**.
 
@@ -166,7 +166,7 @@ Alavancagem de simulação: **10x a 20x**.
 | SUI_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | SOL_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | SUI_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
-| XRP_USDT | ROMPIMENTO_M1_VOLUME | LONG | POSSIVEL | ANTECIPADA | aguardando gatilho |
+| XRP_USDT | ROMPIMENTO_M1_VOLUME | LONG | INVALIDADO | ANTECIPADA | SEGUNDO_M1_NAO_SUSTENTOU |
 | EGLD_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | AVAX_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | LINK_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -620,7 +620,7 @@ Alavancagem de simulação: **10x a 20x**.
 | TAO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | CONFIRMADA | CUSTO_RELATIVO_ELEVADO |
 | INJ_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | HYPE_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
-| XLM_USDT | ROMPIMENTO_M1_VOLUME | LONG | POSSIVEL | ANTECIPADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
+| XLM_USDT | ROMPIMENTO_M1_VOLUME | LONG | INVALIDADO | ANTECIPADA | COLETA_NAO_VALIDADA_NESTA_RODADA |
 | PEPE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | PEPE_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | STRK_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -1582,16 +1582,5 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
-- SOL_USDT: MEXC não confirmou sucesso: 510
-- SUI_USDT: MEXC não confirmou sucesso: 510
-- PEPE_USDT: MEXC não confirmou sucesso: 510
-- DOGE_USDT: MEXC não confirmou sucesso: 510
-- LINK_USDT: MEXC não confirmou sucesso: 510
-- ADA_USDT: MEXC não confirmou sucesso: 510
-- UNI_USDT: MEXC não confirmou sucesso: 510
-- BNB_USDT: MEXC não confirmou sucesso: 510
-- LTC_USDT: MEXC não confirmou sucesso: 510
-- XLM_USDT: MEXC não confirmou sucesso: 510
-- INJ_USDT: MEXC não confirmou sucesso: 510
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
