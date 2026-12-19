@@ -1383,36 +1383,41 @@
       "entry_at": 1797642000,
       "status": "SEM_SINAL",
       "observed_at": 1797639997
+    },
+    {
+      "decision": 1797645600,
+      "entry_at": 1797649200,
+      "status": "PERDIDO_POR_ATRASO"
+    },
+    {
+      "decision": 1797652800,
+      "entry_at": 1797656400,
+      "status": "PERDIDO_POR_ATRASO"
+    },
+    {
+      "decision": 1797660000,
+      "entry_at": 1797663600,
+      "status": "SEM_SINAL",
+      "observed_at": 1797660513
     }
   ],
-  "trades": [],
-  "position": {
-    "decision": 1797544800,
-    "entry_at": 1797548400,
-    "status": "REGISTRADO",
-    "observed_at": 1797547603,
-    "symbol": "WLD_USDT",
-    "side": -1,
-    "stop_distance": 0.055,
-    "score": 1.786961325631801,
-    "contract": {
-      "priceUnit": "0.0001",
-      "contractSize": "1",
-      "volUnit": "1",
-      "minVol": "1",
-      "maintenanceMarginRate": "0.0023",
-      "liquidationFeeRate": "0"
-    },
-    "entry": 0.2255,
-    "stop": 0.23800000000000002,
-    "target": 0.2031,
-    "contracts": 607.0,
-    "tick": 0.0001,
-    "notional": 136.8785,
-    "maintenance_and_liquidation_fee": 0.0023,
-    "marked_hours": 25
-  },
-  "balance": 1000.0,
+  "trades": [
+    {
+      "symbol": "WLD_USDT",
+      "side": -1,
+      "entry_at": 1797548400,
+      "entry": 0.2255,
+      "stop": 0.23800000000000002,
+      "target": 0.2031,
+      "notional": 136.8785,
+      "exit_at": 1797642000,
+      "reason": "STOP",
+      "pnl": -8.065660122399999,
+      "funding_position": 0.0004101694013303769
+    }
+  ],
+  "position": null,
+  "balance": 991.9343398776,
   "peak": 1002.526514886,
-  "max_drawdown": 0.009891214454240682
+  "max_drawdown": 0.010565481162963963
 }
