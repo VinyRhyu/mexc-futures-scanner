@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 22/12/2026 17:55:44 BRT.
+Modo: **paper**. Análise: 22/12/2026 17:56:50 BRT.
 
 Fonte: OK
 Cobertura: 27/27 contratos selecionados.
@@ -1387,6 +1387,5 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
-- AVAX_USDT: LACUNA_M1_REINICIO_APENAS_FUTURO
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
