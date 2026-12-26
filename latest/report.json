@@ -1,5 +1,5 @@
 {
-  "analyzed_at": 1798247764,
+  "analyzed_at": 1798247804,
   "analyzed_symbols": 24,
   "config_fingerprint": "a0c2766956c79181fa62",
   "diagnostics": [],
@@ -2657,37 +2657,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.835253,
+      "duration_s": 1.557258,
       "event": "end",
-      "finished_at_utc": "2026-12-26T01:15:48.552016+00:00",
+      "finished_at_utc": "2026-12-26T01:16:28.587106+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "51876130477",
-      "started_at_utc": "2026-12-26T01:15:47.716787+00:00",
+      "run_id": "51876234375",
+      "started_at_utc": "2026-12-26T01:16:27.029872+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 16.434096,
+      "duration_s": 15.826782,
       "event": "end",
-      "finished_at_utc": "2026-12-26T01:16:04.987034+00:00",
+      "finished_at_utc": "2026-12-26T01:16:44.414889+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "51876130477",
-      "started_at_utc": "2026-12-26T01:15:48.552975+00:00",
+      "run_id": "51876234375",
+      "started_at_utc": "2026-12-26T01:16:28.588132+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.310509,
+      "duration_s": 0.361901,
       "event": "end",
-      "finished_at_utc": "2026-12-26T01:16:05.297673+00:00",
+      "finished_at_utc": "2026-12-26T01:16:44.776886+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "51876130477",
-      "started_at_utc": "2026-12-26T01:16:04.987187+00:00",
+      "run_id": "51876234375",
+      "started_at_utc": "2026-12-26T01:16:44.415011+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -2741,6 +2741,31 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "AVAX_USDT",
       "upper": "5.972",
+      "variants": {}
+    },
+    {
+      "atr": "195.2474074776028557059570316",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "006f777b1360c196ccab",
+      "formed_at": 1798247700,
+      "id": "006f777b1360c196ccab",
+      "last_bar": 1798247760,
+      "level": "50022.4",
+      "lower": "49676.0",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "49924.7",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "BTC_USDT",
+      "upper": "50022.4",
       "variants": {}
     },
     {
@@ -4302,7 +4327,7 @@
           "entry_low": "0.000926",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -4320,7 +4345,7 @@
           "entry_low": "0.000926",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -6303,7 +6328,7 @@
       "family": "143b3d5e34865260be81",
       "formed_at": 1798246800,
       "id": "143b3d5e34865260be81",
-      "last_bar": 1798247700,
+      "last_bar": 1798247760,
       "level": "0.06237",
       "lower": "0.06237",
       "observations": [],
@@ -6446,6 +6471,31 @@
       "variants": {}
     },
     {
+      "atr": "0.0009347759147373603668180177336",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "15131acff72d1b46ff6e",
+      "formed_at": 1798247700,
+      "id": "15131acff72d1b46ff6e",
+      "last_bar": 1798247760,
+      "level": "0.1601",
+      "lower": "0.1584",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "0.1596",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "ONDO_USDT",
+      "upper": "0.1601",
+      "variants": {}
+    },
+    {
       "atr": "0.2801100303348439917517227006",
       "detected_at": 1798218900,
       "entry_started_at": 0,
@@ -6518,6 +6568,31 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "UNI_USDT",
       "upper": "4.616",
+      "variants": {}
+    },
+    {
+      "atr": "0.0005364580286864140966653183089",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "15976da9ce4d1bd8a267",
+      "formed_at": 1798247700,
+      "id": "15976da9ce4d1bd8a267",
+      "last_bar": 1798247760,
+      "level": "0.10765",
+      "lower": "0.10765",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "0.10792",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "ARB_USDT",
+      "upper": "0.10881",
       "variants": {}
     },
     {
@@ -6863,7 +6938,7 @@
           "entry_low": "0.000888",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -8658,7 +8733,7 @@
           "entry_low": "0.000902",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -9572,7 +9647,7 @@
           "entry_low": "0.000918",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -10160,7 +10235,7 @@
           "entry_low": "0.000923",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -13776,7 +13851,7 @@
           "entry_low": "0.000888",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -15084,6 +15159,31 @@
       "variants": {}
     },
     {
+      "atr": "0.1685332191729004301656658116",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "463a0271bd1e2d2285a2",
+      "formed_at": 1798247700,
+      "id": "463a0271bd1e2d2285a2",
+      "last_bar": 1798247760,
+      "level": "42.44",
+      "lower": "42.07",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "42.35",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "LTC_USDT",
+      "upper": "42.44",
+      "variants": {}
+    },
+    {
       "atr": "0.000004822872470990261603479803501",
       "detected_at": 1798242300,
       "entry_started_at": 0,
@@ -16131,7 +16231,7 @@
       "family": "4c10151204c669db4f0a",
       "formed_at": 1798246800,
       "id": "4c10151204c669db4f0a",
-      "last_bar": 1798247700,
+      "last_bar": 1798247760,
       "level": "805.51",
       "lower": "805.51",
       "observations": [],
@@ -17251,6 +17351,45 @@
       }
     },
     {
+      "atr": "0.0005334383714559794374955136379",
+      "detected_at": 1798247700,
+      "entry_started_at": 1798247760,
+      "expires_at": 1798249560,
+      "family": "53b2daf2e9f0f1434622",
+      "formed_at": 1798247700,
+      "id": "53b2daf2e9f0f1434622",
+      "last_bar": 1798247760,
+      "level": "0.06332",
+      "lower": "0.06237",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 1798247760,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "0.06305",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "STRK_USDT",
+      "upper": "0.06332",
+      "variants": {
+        "ANTECIPADA": {
+          "entry_high": "0.06363",
+          "entry_low": "0.06339",
+          "financial": {},
+          "kind": "ANTECIPADA",
+          "reason": "",
+          "reference": "0.0635",
+          "status": "AGUARDANDO_CONFIRMACAO",
+          "stop": "0.06305",
+          "target": "0.06419",
+          "target_origin": "PIVO_CONHECIDO",
+          "triggered_at": 1798247760
+        }
+      }
+    },
+    {
       "atr": "0.0001797727131476601665953938532",
       "detected_at": 1798181100,
       "entry_started_at": 0,
@@ -17323,6 +17462,31 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "SOL_USDT",
       "upper": "61.59",
+      "variants": {}
+    },
+    {
+      "atr": "0.02687592901567744550339490076",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "545826b4fdeb53958f02",
+      "formed_at": 1798247700,
+      "id": "545826b4fdeb53958f02",
+      "last_bar": 1798247760,
+      "level": "5.301",
+      "lower": "5.219",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "5.287",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "INJ_USDT",
+      "upper": "5.301",
       "variants": {}
     },
     {
@@ -18195,6 +18359,31 @@
           "triggered_at": 1798185120
         }
       }
+    },
+    {
+      "atr": "0.0005334383714559794374955136379",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "584ad637612f1e85aa5c",
+      "formed_at": 1798247700,
+      "id": "584ad637612f1e85aa5c",
+      "last_bar": 1798247760,
+      "level": "0.06237",
+      "lower": "0.06237",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "0.06264",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "STRK_USDT",
+      "upper": "0.06332",
+      "variants": {}
     },
     {
       "atr": "0.0006337006061551176344456595541",
@@ -20221,6 +20410,31 @@
       }
     },
     {
+      "atr": "195.2474074776028557059570316",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "6617039f36a2021d3f61",
+      "formed_at": 1798247700,
+      "id": "6617039f36a2021d3f61",
+      "last_bar": 1798247760,
+      "level": "49676.0",
+      "lower": "49676.0",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "49773.7",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "BTC_USDT",
+      "upper": "50022.4",
+      "variants": {}
+    },
+    {
       "atr": "0.0004978108490229527460185976919",
       "detected_at": 1798174800,
       "entry_started_at": 0,
@@ -21384,7 +21598,7 @@
           "entry_low": "0.000903",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -23206,6 +23420,31 @@
       "variants": {}
     },
     {
+      "atr": "0.02687592901567744550339490076",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "799999a04c7c8874250c",
+      "formed_at": 1798247700,
+      "id": "799999a04c7c8874250c",
+      "last_bar": 1798247760,
+      "level": "5.219",
+      "lower": "5.219",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "5.233",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "INJ_USDT",
+      "upper": "5.301",
+      "variants": {}
+    },
+    {
       "atr": "0.002500307031250953972850589361",
       "detected_at": 1798172100,
       "entry_started_at": 0,
@@ -24219,7 +24458,7 @@
           "entry_low": "0.000933",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -25925,6 +26164,45 @@
       "variants": {}
     },
     {
+      "atr": "0.0005364580286864140966653183089",
+      "detected_at": 1798247700,
+      "entry_started_at": 1798247760,
+      "expires_at": 1798249560,
+      "family": "888026e3917bf103f42c",
+      "formed_at": 1798247700,
+      "id": "888026e3917bf103f42c",
+      "last_bar": 1798247760,
+      "level": "0.10881",
+      "lower": "0.10765",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 1798247760,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "LONG",
+      "status": "POSSIVEL",
+      "stop": "0.10854",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "ARB_USDT",
+      "upper": "0.10881",
+      "variants": {
+        "ANTECIPADA": {
+          "entry_high": "0.10906",
+          "entry_low": "0.10888",
+          "financial": {},
+          "kind": "ANTECIPADA",
+          "reason": "",
+          "reference": "0.10893",
+          "status": "AGUARDANDO_CONFIRMACAO",
+          "stop": "0.10854",
+          "target": "0.10899",
+          "target_origin": "PIVO_CONHECIDO",
+          "triggered_at": 1798247760
+        }
+      }
+    },
+    {
       "atr": "0.0006819496428380762757950809541",
       "detected_at": 1798218900,
       "entry_started_at": 0,
@@ -26128,7 +26406,7 @@
           "entry_low": "0.000913",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -27345,7 +27623,7 @@
           "entry_low": "0.000896",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -27363,7 +27641,7 @@
           "entry_low": "0.000896",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -27590,7 +27868,7 @@
           "entry_low": "0.000923",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -28795,6 +29073,31 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "GALA_USDT",
       "upper": "0.000899",
+      "variants": {}
+    },
+    {
+      "atr": "0.0009347759147373603668180177336",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "98f80f8cdc970abe3279",
+      "formed_at": 1798247700,
+      "id": "98f80f8cdc970abe3279",
+      "last_bar": 1798247760,
+      "level": "0.1584",
+      "lower": "0.1584",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "0.1589",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "ONDO_USDT",
+      "upper": "0.1601",
       "variants": {}
     },
     {
@@ -33034,17 +33337,17 @@
     {
       "atr": "0.0005206259384910547664191620454",
       "detected_at": 1798246800,
-      "entry_started_at": 0,
-      "expires_at": 1798248600,
+      "entry_started_at": 1798247760,
+      "expires_at": 1798249560,
       "family": "b05dbf2357269e77c331",
       "formed_at": 1798246800,
       "id": "b05dbf2357269e77c331",
-      "last_bar": 1798247700,
+      "last_bar": 1798247760,
       "level": "0.06328",
       "lower": "0.06237",
       "observations": [],
       "preparation_expires_at": 1798248600,
-      "reaction_at": 0,
+      "reaction_at": 1798247760,
       "reaction_extreme": null,
       "reason": "",
       "revision": 0,
@@ -33054,7 +33357,21 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "STRK_USDT",
       "upper": "0.06328",
-      "variants": {}
+      "variants": {
+        "ANTECIPADA": {
+          "entry_high": "0.06363",
+          "entry_low": "0.06337",
+          "financial": {},
+          "kind": "ANTECIPADA",
+          "reason": "",
+          "reference": "0.0635",
+          "status": "AGUARDANDO_CONFIRMACAO",
+          "stop": "0.06301",
+          "target": "0.06419",
+          "target_origin": "PROJECAO_DA_FAIXA",
+          "triggered_at": 1798247760
+        }
+      }
     },
     {
       "atr": "0.02122447227579444725894054979",
@@ -33154,7 +33471,7 @@
           "entry_low": "0.000899",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -36169,7 +36486,7 @@
       "family": "c317d1c9bbd154c14ed0",
       "formed_at": 1798246800,
       "id": "c317d1c9bbd154c14ed0",
-      "last_bar": 1798247700,
+      "last_bar": 1798247760,
       "level": "821.23",
       "lower": "805.51",
       "observations": [],
@@ -37025,6 +37342,31 @@
       "variants": {}
     },
     {
+      "atr": "0.1685332191729004301656658116",
+      "detected_at": 1798247700,
+      "entry_started_at": 0,
+      "expires_at": 1798249500,
+      "family": "c88e6ce739d2c7f81972",
+      "formed_at": 1798247700,
+      "id": "c88e6ce739d2c7f81972",
+      "last_bar": 1798247760,
+      "level": "42.07",
+      "lower": "42.07",
+      "observations": [],
+      "preparation_expires_at": 1798249500,
+      "reaction_at": 0,
+      "reaction_extreme": null,
+      "reason": "",
+      "revision": 0,
+      "side": "SHORT",
+      "status": "POSSIVEL",
+      "stop": "42.16",
+      "strategy": "ROMPIMENTO_M1_VOLUME",
+      "symbol": "LTC_USDT",
+      "upper": "42.44",
+      "variants": {}
+    },
+    {
       "atr": "0.0009539689334257957004172034079",
       "detected_at": 1798168500,
       "entry_started_at": 1798169040,
@@ -37306,7 +37648,7 @@
           "entry_low": "0.000933",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -40003,7 +40345,7 @@
           "entry_low": "0.000895",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -40479,7 +40821,7 @@
           "entry_low": "0.000913",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -42746,7 +43088,7 @@
           "entry_low": "0.000883",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -42764,7 +43106,7 @@
           "entry_low": "0.000883",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -45799,7 +46141,7 @@
           "entry_low": "0.000903",
           "financial": {
             "reasons": [
-              "FALHA_DA_FONTE_NESTA_RODADA"
+              "COLETA_NAO_VALIDADA_NESTA_RODADA"
             ],
             "status": "BLOQUEADA"
           },
@@ -46251,306 +46593,6 @@
       "strategy": "ROMPIMENTO_M1_VOLUME",
       "symbol": "LTC_USDT",
       "upper": "42.24",
-      "variants": {}
-    },
-    {
-      "atr": "0.0005364580286864140966653183089",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "888026e3917bf103f42c",
-      "formed_at": 1798247700,
-      "id": "888026e3917bf103f42c",
-      "last_bar": 0,
-      "level": "0.10881",
-      "lower": "0.10765",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "0.10854",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "ARB_USDT",
-      "upper": "0.10881",
-      "variants": {}
-    },
-    {
-      "atr": "0.0005364580286864140966653183089",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "15976da9ce4d1bd8a267",
-      "formed_at": 1798247700,
-      "id": "15976da9ce4d1bd8a267",
-      "last_bar": 0,
-      "level": "0.10765",
-      "lower": "0.10765",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "0.10792",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "ARB_USDT",
-      "upper": "0.10881",
-      "variants": {}
-    },
-    {
-      "atr": "195.2474074776028557059570316",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "006f777b1360c196ccab",
-      "formed_at": 1798247700,
-      "id": "006f777b1360c196ccab",
-      "last_bar": 0,
-      "level": "50022.4",
-      "lower": "49676.0",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "49924.7",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "BTC_USDT",
-      "upper": "50022.4",
-      "variants": {}
-    },
-    {
-      "atr": "195.2474074776028557059570316",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "6617039f36a2021d3f61",
-      "formed_at": 1798247700,
-      "id": "6617039f36a2021d3f61",
-      "last_bar": 0,
-      "level": "49676.0",
-      "lower": "49676.0",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "49773.7",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "BTC_USDT",
-      "upper": "50022.4",
-      "variants": {}
-    },
-    {
-      "atr": "0.02687592901567744550339490076",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "545826b4fdeb53958f02",
-      "formed_at": 1798247700,
-      "id": "545826b4fdeb53958f02",
-      "last_bar": 0,
-      "level": "5.301",
-      "lower": "5.219",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "5.287",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "INJ_USDT",
-      "upper": "5.301",
-      "variants": {}
-    },
-    {
-      "atr": "0.02687592901567744550339490076",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "799999a04c7c8874250c",
-      "formed_at": 1798247700,
-      "id": "799999a04c7c8874250c",
-      "last_bar": 0,
-      "level": "5.219",
-      "lower": "5.219",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "5.233",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "INJ_USDT",
-      "upper": "5.301",
-      "variants": {}
-    },
-    {
-      "atr": "0.1685332191729004301656658116",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "463a0271bd1e2d2285a2",
-      "formed_at": 1798247700,
-      "id": "463a0271bd1e2d2285a2",
-      "last_bar": 0,
-      "level": "42.44",
-      "lower": "42.07",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "42.35",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "LTC_USDT",
-      "upper": "42.44",
-      "variants": {}
-    },
-    {
-      "atr": "0.1685332191729004301656658116",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "c88e6ce739d2c7f81972",
-      "formed_at": 1798247700,
-      "id": "c88e6ce739d2c7f81972",
-      "last_bar": 0,
-      "level": "42.07",
-      "lower": "42.07",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "42.16",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "LTC_USDT",
-      "upper": "42.44",
-      "variants": {}
-    },
-    {
-      "atr": "0.0009347759147373603668180177336",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "15131acff72d1b46ff6e",
-      "formed_at": 1798247700,
-      "id": "15131acff72d1b46ff6e",
-      "last_bar": 0,
-      "level": "0.1601",
-      "lower": "0.1584",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "0.1596",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "ONDO_USDT",
-      "upper": "0.1601",
-      "variants": {}
-    },
-    {
-      "atr": "0.0009347759147373603668180177336",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "98f80f8cdc970abe3279",
-      "formed_at": 1798247700,
-      "id": "98f80f8cdc970abe3279",
-      "last_bar": 0,
-      "level": "0.1584",
-      "lower": "0.1584",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "0.1589",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "ONDO_USDT",
-      "upper": "0.1601",
-      "variants": {}
-    },
-    {
-      "atr": "0.0005334383714559794374955136379",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "53b2daf2e9f0f1434622",
-      "formed_at": 1798247700,
-      "id": "53b2daf2e9f0f1434622",
-      "last_bar": 0,
-      "level": "0.06332",
-      "lower": "0.06237",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "LONG",
-      "status": "POSSIVEL",
-      "stop": "0.06305",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "STRK_USDT",
-      "upper": "0.06332",
-      "variants": {}
-    },
-    {
-      "atr": "0.0005334383714559794374955136379",
-      "detected_at": 1798247700,
-      "entry_started_at": 0,
-      "expires_at": 1798249500,
-      "family": "584ad637612f1e85aa5c",
-      "formed_at": 1798247700,
-      "id": "584ad637612f1e85aa5c",
-      "last_bar": 0,
-      "level": "0.06237",
-      "lower": "0.06237",
-      "observations": [],
-      "preparation_expires_at": 1798249500,
-      "reaction_at": 0,
-      "reaction_extreme": null,
-      "reason": "",
-      "revision": 0,
-      "side": "SHORT",
-      "status": "POSSIVEL",
-      "stop": "0.06264",
-      "strategy": "ROMPIMENTO_M1_VOLUME",
-      "symbol": "STRK_USDT",
-      "upper": "0.06332",
       "variants": {}
     }
   ],
