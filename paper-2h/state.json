@@ -1903,7 +1903,7 @@
     {
       "decision": 1798329600,
       "entry_at": 1798333200,
-      "status": "REGISTRADO",
+      "status": "ENTRADA_SIMULADA",
       "observed_at": 1798332039,
       "symbol": "TAO_USDT",
       "side": -1,
@@ -1917,6 +1917,21 @@
         "maintenanceMarginRate": "0.0023",
         "liquidationFeeRate": "0"
       }
+    },
+    {
+      "decision": 1798336800,
+      "entry_at": 1798340400,
+      "status": "PERDIDO_POR_ATRASO"
+    },
+    {
+      "decision": 1798344000,
+      "entry_at": 1798347600,
+      "status": "PERDIDO_POR_ATRASO"
+    },
+    {
+      "decision": 1798351200,
+      "entry_at": 1798354800,
+      "status": "PERDIDO_POR_ATRASO"
     }
   ],
   "trades": [
@@ -1947,8 +1962,33 @@
       "funding_position": 0.00019057115160915085
     }
   ],
-  "position": null,
+  "position": {
+    "decision": 1798329600,
+    "entry_at": 1798333200,
+    "status": "REGISTRADO",
+    "observed_at": 1798332039,
+    "symbol": "TAO_USDT",
+    "side": -1,
+    "stop_distance": 0.055,
+    "score": 1.2344205234150922,
+    "contract": {
+      "priceUnit": "0.01",
+      "contractSize": "0.01",
+      "volUnit": "1",
+      "minVol": "1",
+      "maintenanceMarginRate": "0.0023",
+      "liquidationFeeRate": "0"
+    },
+    "entry": 184.51,
+    "stop": 194.66,
+    "target": 166.24,
+    "contracts": 75.0,
+    "tick": 0.01,
+    "notional": 138.3825,
+    "maintenance_and_liquidation_fee": 0.0023,
+    "marked_hours": 6
+  },
   "balance": 1003.7372829769,
-  "peak": 1003.7372829769,
+  "peak": 1006.4157925069001,
   "max_drawdown": 0.013249182742673171
 }
