@@ -1,6 +1,6 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 27/12/2026 01:13:38 BRT.
+Modo: **paper**. Análise: 27/12/2026 01:14:36 BRT.
 
 Fonte: OK
 Cobertura: 23/23 contratos selecionados.
@@ -39,7 +39,7 @@ Alavancagem de simulação: **10x a 20x**.
 | BTC_USDT | ROMPIMENTO_M1_VOLUME | LONG | EVENTO_PASSADO | ANTECIPADA | FALHA_DA_FONTE_NESTA_RODADA |
 | AAVE_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
 | TAO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | ANTECIPADA | PLANO_NAO_ATUAL |
-| TAO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | CONFIRMADA | PRECO_FORA_DO_PLANO |
+| TAO_USDT | ROMPIMENTO_M1_VOLUME | SHORT | ATIVO | CONFIRMADA | VIAVEL_SIMULADO |
 | AAVE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | XRP_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | AAVE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -1508,7 +1508,7 @@ Alavancagem de simulação: **10x a 20x**.
 
 | Contrato | Direção | Entrada estimada | SL | TP1 | Retorno/risco | Resultado |
 | --- | --- | --- | --- | --- | --- | --- |
-| TAO_USDT | SHORT | indisponível | indisponível | indisponível | indisponível | PLANO_FINANCEIRO_INDISPONIVEL |
+| TAO_USDT | SHORT | 180.45 | 184.9473692307692307692307692 | 178.77 | 0.27 | RETORNO_RISCO_INSUFICIENTE |
 
 ## Diagnósticos
 
