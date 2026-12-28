@@ -1,9 +1,9 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 28/12/2026 07:53:55 BRT.
+Modo: **paper**. Análise: 28/12/2026 07:54:38 BRT.
 
-Fonte: PARCIAL
-Cobertura: 19/25 contratos selecionados.
+Fonte: OK
+Cobertura: 25/25 contratos selecionados.
 
 Retorno/risco líquido mínimo: **1:1**.
 
@@ -1048,11 +1048,5 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
-- XRP_USDT: MEXC não confirmou sucesso: 510
-- ENA_USDT: MEXC não confirmou sucesso: 510
-- UNI_USDT: MEXC não confirmou sucesso: 510
-- DOGE_USDT: MEXC não confirmou sucesso: 510
-- AVAX_USDT: MEXC não confirmou sucesso: 510
-- AAVE_USDT: MEXC não confirmou sucesso: 510
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
