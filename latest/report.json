@@ -1,8 +1,13 @@
 {
-  "analyzed_at": 1798572458,
-  "analyzed_symbols": 23,
+  "analyzed_at": 1798572541,
+  "analyzed_symbols": 25,
   "config_fingerprint": "a0c2766956c79181fa62",
-  "diagnostics": [],
+  "diagnostics": [
+    {
+      "reason": "LACUNA_M1_REINICIO_APENAS_FUTURO",
+      "symbol": "FET_USDT"
+    }
+  ],
   "excluded": [
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -101,10 +106,6 @@
       "symbol": "BAN_USDT"
     },
     {
-      "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
-      "symbol": "ONDO_USDT"
-    },
-    {
       "reason": "CLASSIFICACAO_PENDENTE",
       "symbol": "SOLC_USDT"
     },
@@ -179,10 +180,6 @@
     {
       "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
       "symbol": "DOT_USDT"
-    },
-    {
-      "reason": "VOLUME_FINANCEIRO_INSUFICIENTE",
-      "symbol": "FET_USDT"
     },
     {
       "reason": "CLASSIFICACAO_PENDENTE",
@@ -2669,37 +2666,37 @@
   "operational_timings": [
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 1.749578,
+      "duration_s": 0.854389,
       "event": "end",
-      "finished_at_utc": "2026-12-29T19:27:23.145955+00:00",
+      "finished_at_utc": "2026-12-29T19:28:44.901141+00:00",
       "phase": "market_catalog",
       "run_attempt": "1",
-      "run_id": "52596399900",
-      "started_at_utc": "2026-12-29T19:27:21.396400+00:00",
+      "run_id": "52596570941",
+      "started_at_utc": "2026-12-29T19:28:44.046782+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 15.208672,
+      "duration_s": 16.447197,
       "event": "end",
-      "finished_at_utc": "2026-12-29T19:27:38.355469+00:00",
+      "finished_at_utc": "2026-12-29T19:29:01.349131+00:00",
       "phase": "candles_collect",
       "run_attempt": "1",
-      "run_id": "52596399900",
-      "started_at_utc": "2026-12-29T19:27:23.146819+00:00",
+      "run_id": "52596570941",
+      "started_at_utc": "2026-12-29T19:28:44.901966+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     },
     {
       "commit": "d35a4e7c6ad6342bac63333f59e407998dc38f35",
-      "duration_s": 0.410519,
+      "duration_s": 0.286525,
       "event": "end",
-      "finished_at_utc": "2026-12-29T19:27:38.766114+00:00",
+      "finished_at_utc": "2026-12-29T19:29:01.635761+00:00",
       "phase": "analysis_and_finance",
       "run_attempt": "1",
-      "run_id": "52596399900",
-      "started_at_utc": "2026-12-29T19:27:38.355619+00:00",
+      "run_id": "52596570941",
+      "started_at_utc": "2026-12-29T19:29:01.349260+00:00",
       "status": "OK",
       "telemetry": "phase_v1"
     }
@@ -12778,7 +12775,7 @@
       "family": "53ea5d1353e5dc47d6a5",
       "formed_at": 1798570800,
       "id": "53ea5d1353e5dc47d6a5",
-      "last_bar": 1798572420,
+      "last_bar": 1798572480,
       "level": "0.05836",
       "lower": "0.05836",
       "observations": [],
@@ -18844,7 +18841,7 @@
       "family": "821657b5471f4808092a",
       "formed_at": 1798570800,
       "id": "821657b5471f4808092a",
-      "last_bar": 1798572420,
+      "last_bar": 1798572480,
       "level": "172.29",
       "lower": "172.29",
       "observations": [],
@@ -22629,7 +22626,7 @@
       "family": "a5526410c1f5c709adb9",
       "formed_at": 1798570800,
       "id": "a5526410c1f5c709adb9",
-      "last_bar": 1798572420,
+      "last_bar": 1798572480,
       "level": "176.84",
       "lower": "172.29",
       "observations": [],
@@ -29756,7 +29753,7 @@
       "family": "d6457ed8e3b4d742f5c5",
       "formed_at": 1798570800,
       "id": "d6457ed8e3b4d742f5c5",
-      "last_bar": 1798572420,
+      "last_bar": 1798572480,
       "level": "0.06137",
       "lower": "0.05836",
       "observations": [],
@@ -35442,7 +35439,7 @@
       "variants": {}
     }
   ],
-  "selected_symbols": 23,
+  "selected_symbols": 25,
   "signal_model": "m1_volume50_v1",
   "sinais_proprios_simulados": {
     "candidatos": [],
