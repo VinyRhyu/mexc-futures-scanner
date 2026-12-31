@@ -3,7 +3,7 @@
 - Universo avaliado: 26 contratos
 - Primeira decisão programada em 2026-11-26T18:00:00+00:00
 - Fim da janela de sinais em 2027-01-10T18:00:00+00:00
-- Decisões registradas por estado: `{"ENTRADA_SIMULADA": 3, "IGNORADO_LIMITE_DA_CARTEIRA": 2, "PERDIDO_POR_ATRASO": 371, "SEM_SINAL": 34}`
+- Decisões registradas por estado: `{"ENTRADA_SIMULADA": 3, "IGNORADO_LIMITE_DA_CARTEIRA": 2, "PERDIDO_POR_ATRASO": 373, "REGISTRADO": 1, "SEM_SINAL": 34}`
 - Posição em simulação: nenhuma
 - Operações encerradas: 3
 - Operações com lucro: 2
