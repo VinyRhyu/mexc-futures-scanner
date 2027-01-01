@@ -112,8 +112,12 @@ def main():
     unresolved = []
     for row in eligible:
         q = queued.get(row["event_id"], {})
+        row = dict(row, symbol=row.get("symbol") or q.get("symbol") or "",
+                   side=row.get("side") or q.get("side") or "",
+                   expires_at=row.get("expires_at") or q.get("expires_at") or row["sent_at"])
         f = q.get("financial", {})
-        if f.get("status") != "VIAVEL_SIMULADO" or not q.get("stop") or not q.get("target"):
+        if (f.get("status") != "VIAVEL_SIMULADO" or not q.get("stop") or not q.get("target")
+                or not row["symbol"] or row["side"] not in ("LONG", "SHORT")):
             unresolved.append(dict(id=row["event_id"], symbol=row["symbol"], side=row["side"],
                                    sent_at=row["sent_at"], status="SEM_REGISTRO_DE_ENTRADA"))
             continue
