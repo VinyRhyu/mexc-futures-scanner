@@ -81,6 +81,7 @@ def audit_symbol(client, cutoff, symbol, signals):
 def main():
     root = Path("scanner-ledger/audit")
     queued, sent = {}, {}
+    financial = defaultdict(list)
     for file in sorted(root.glob("decisions-*.jsonl")):
         for line in file.read_text(encoding="utf-8").splitlines():
             if not line.strip():
@@ -88,21 +89,39 @@ def main():
             row = json.loads(line)
             if row.get("event") == "entry_queued":
                 queued[row["event_id"]] = row
+            elif row.get("event") == "financial_evaluation" and row.get("financial", {}).get("status") == "VIAVEL_SIMULADO":
+                financial[(row["plan_id"], row["variant"])].append(row)
             elif row.get("event") == "delivery_sent" and row.get("status") == "SENT":
                 sent[row["event_id"]] = row
+    for r in sent.values():
+        if r["event_id"] in queued:
+            continue
+        matches = [q for q in financial.get((r.get("plan_id"), r.get("variant")), [])
+                   if 0 <= r["sent_at"] - q["observed_at"] <= 15
+                   and q.get("symbol") == r.get("symbol") and q.get("side") == r.get("side")]
+        if matches:
+            queued[r["event_id"]] = max(matches, key=lambda q: q["observed_at"])
     eligible = [r for r in sent.values()
-                if queued[r["event_id"]].get("strategy") == "ROMPIMENTO_M1_VOLUME"]
+                if queued.get(r["event_id"], {}).get("strategy", "ROMPIMENTO_M1_VOLUME")
+                == "ROMPIMENTO_M1_VOLUME"]
     eligible.sort(key=lambda r: (r["sent_at"], r["event_id"]), reverse=True)
     client = MexcClient(timeout=10)
     cutoff = 1798804260
     assert cutoff <= client.server_time()
     groups = defaultdict(list)
+    unresolved = []
     for row in eligible:
-        q = queued[row["event_id"]]
-        f = q["financial"]
-        assert f["status"] == "VIAVEL_SIMULADO"
+        q = queued.get(row["event_id"], {})
+        f = q.get("financial", {})
+        if f.get("status") != "VIAVEL_SIMULADO" or not q.get("stop") or not q.get("target"):
+            unresolved.append(dict(id=row["event_id"], symbol=row["symbol"], side=row["side"],
+                                   sent_at=row["sent_at"], status="SEM_REGISTRO_DE_ENTRADA"))
+            continue
         low, entry, high = map(Decimal, (q["entry_low"], f["entry_vwap"], q["entry_high"]))
-        assert low <= entry <= high and row["sent_at"] < row["expires_at"]
+        if not low <= entry <= high or row["sent_at"] >= row["expires_at"]:
+            unresolved.append(dict(id=row["event_id"], symbol=row["symbol"], side=row["side"],
+                                   sent_at=row["sent_at"], status="ENTRADA_FORA_DA_FAIXA_OU_PRAZO"))
+            continue
         margin = Decimal(str(f["contracts"])) * Decimal(str(f["contract_size"])) * entry / int(f["leverage"])
         groups[row["symbol"]].append(dict(
             id=row["event_id"], symbol=row["symbol"], side=row["side"], sent_at=row["sent_at"],
@@ -114,13 +133,15 @@ def main():
     with ThreadPoolExecutor(max_workers=7) as pool:
         results = [row for group in pool.map(lambda g: audit_symbol(client, cutoff, *g), groups.items())
                    for row in group]
+    results.extend(unresolved)
     results.sort(key=lambda r: (r["sent_at"], r["id"]), reverse=True)
     counts = Counter(r["status"] for r in results)
     for row in results:
         print("AUDIT_ROW " + json.dumps([
             row["id"], row["symbol"], row["side"], row["sent_at"], row["status"], row.get("event_at"),
-            row["leverage"], row["entry"], row["stop"], row["target"],
-            round(float(row["gain"]), 8), round(float(row["loss"]), 8), row.get("detail"),
+            row.get("leverage"), row.get("entry"), row.get("stop"), row.get("target"),
+            round(float(row["gain"]), 8) if "gain" in row else None,
+            round(float(row["loss"]), 8) if "loss" in row else None, row.get("detail"),
         ], separators=(",", ":")), flush=True)
     print("AUDIT_COUNTS " + json.dumps(dict(counts), sort_keys=True), flush=True)
     Path("resultado.json").write_text(json.dumps({"cutoff":cutoff, "counts":counts, "rows":results},
