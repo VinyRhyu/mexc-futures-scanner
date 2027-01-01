@@ -1,0 +1,33 @@
+name: Auditoria de alertas MEXC de janeiro
+on:
+  push:
+    branches: [research/auditoria-alertas-20270101]
+    paths: ['.github/workflows/auditoria-alertas-jan.yml', 'research/auditoria_alertas_jan/**']
+
+permissions:
+  contents: read
+
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: 397dbe4717bb9ad8cc58c2bd2cfe678ab6fdabfc
+          path: scanner-ledger
+          sparse-checkout: audit
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Simular alertas do Telegram
+        run: PYTHONPATH=. python research/auditoria_alertas_jan/replay.py
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: auditoria-mexc-janeiro
+          path: resultado.json
+          retention-days: 7
