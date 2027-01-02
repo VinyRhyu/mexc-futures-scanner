@@ -1,9 +1,9 @@
 # MEXC Futures Scanner — rodada
 
-Modo: **paper**. Análise: 01/01/2027 22:41:33 BRT.
+Modo: **paper**. Análise: 01/01/2027 22:42:36 BRT.
 
 Fonte: OK
-Cobertura: 24/24 contratos selecionados.
+Cobertura: 25/25 contratos selecionados.
 
 Retorno/risco líquido mínimo: **1:1**.
 
@@ -432,7 +432,7 @@ Alavancagem de simulação: **10x a 20x**.
 | PEPE_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | CONFIRMADA | RETORNO_RISCO_INSUFICIENTE |
 | BNB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | ANTECIPADA | PLANO_NAO_ATUAL |
 | BNB_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EVENTO_PASSADO | CONFIRMADA | RETORNO_RISCO_INSUFICIENTE |
-| STRK_USDT | ROMPIMENTO_M1_VOLUME | SHORT | POSSIVEL | — | aguardando gatilho |
+| STRK_USDT | ROMPIMENTO_M1_VOLUME | SHORT | POSSIVEL | ANTECIPADA | aguardando gatilho |
 | HYPE_USDT | ROMPIMENTO_M1_VOLUME | SHORT | EXPIRADO | — | PRAZO_ENCERRADO |
 | AAVE_USDT | ROMPIMENTO_M1_VOLUME | LONG | EVENTO_PASSADO | ANTECIPADA | ALVO_JA_ATINGIDO |
 | ARB_USDT | ROMPIMENTO_M1_VOLUME | LONG | EXPIRADO | — | PRAZO_ENCERRADO |
@@ -1164,5 +1164,6 @@ Alavancagem de simulação: **10x a 20x**.
 
 ## Diagnósticos
 
+- FET_USDT: LACUNA_M1_REINICIO_APENAS_FUTURO
 
 Os parâmetros e os custos simulados não demonstram rentabilidade. Sinal técnico e viabilidade para o saldo são avaliações separadas.
